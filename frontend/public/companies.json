@@ -4,12 +4,15 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "squarepoint-capital",
       "tcs"
     ],
     "747": [
       "bloomberg",
       "google",
+      "microsoft",
       "zoho"
     ],
     "748": [
@@ -18,27 +21,31 @@
     "749": [
       "bloomberg",
       "flipkart",
-      "google"
+      "google",
+      "mastercard"
     ],
     "751": [
       "airbnb",
       "databricks",
       "google",
+      "meta",
       "openai"
     ],
     "752": [
       "amazon",
       "bloomberg",
-      "citadel",
       "coupang",
       "de-shaw",
       "ebay",
       "goldman-sachs",
       "google",
       "j-p-morgan",
+      "linkedin",
+      "meta",
+      "microsoft",
       "oracle",
+      "palo-alto-networks",
       "snap",
-      "snapchat",
       "tiktok",
       "uber",
       "zip"
@@ -48,10 +55,11 @@
     ],
     "754": [
       "amazon",
-      "bloomberg",
-      "commvault",
       "google",
-      "inmobi"
+      "ibm",
+      "inmobi",
+      "meesho",
+      "microsoft"
     ],
     "755": [
       "airbnb",
@@ -66,7 +74,9 @@
       "amazon",
       "dp-world",
       "drawbridge",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "758": [
       "google"
@@ -76,11 +86,12 @@
       "amazon",
       "apple",
       "bloomberg",
+      "capital-one",
       "citadel",
       "google",
       "intuit",
-      "pinterest",
-      "roblox",
+      "meta",
+      "microsoft",
       "tiktok"
     ],
     "760": [
@@ -93,9 +104,11 @@
       "bnp-paribas",
       "coursera",
       "google",
-      "grammarly",
+      "imc",
+      "microsoft",
       "nvidia",
       "rubrik",
+      "salesforce",
       "ukg"
     ],
     "762": [
@@ -107,21 +120,28 @@
       "barclays",
       "bloomberg",
       "google",
-      "inmobi",
-      "linkedin"
+      "infosys",
+      "linkedin",
+      "meta",
+      "microsoft"
     ],
     "764": [
-      "intuit",
+      "meta",
       "twitter",
       "x"
     ],
     "765": [
+      "amazon",
       "bloomberg",
       "citadel",
+      "confluent",
       "google",
+      "microsoft",
+      "palo-alto-networks",
       "squarepoint-capital"
     ],
     "766": [
+      "amazon",
       "google",
       "meta",
       "tcs",
@@ -132,27 +152,26 @@
       "amazon",
       "audible",
       "bloomberg",
-      "citadel",
-      "coupang",
       "de-shaw",
-      "ebay",
       "expedia",
       "goldman-sachs",
       "google",
-      "intuit",
+      "ibm",
+      "meta",
       "micro1",
+      "microsoft",
       "oracle",
       "pinterest",
       "roblox",
       "salesforce",
       "tesla",
-      "tiktok",
       "zoho"
     ],
     "768": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "769": [
@@ -160,23 +179,27 @@
       "apple",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "poshmark"
     ],
     "770": [
       "google",
-      "intuit",
-      "roblox"
+      "intuit"
     ],
     "771": [
       "amazon",
       "bloomberg",
       "google",
-      "yandex"
+      "meta",
+      "microsoft"
     ],
     "773": [
       "airbnb",
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "nvidia",
       "uber"
     ],
@@ -189,7 +212,8 @@
     ],
     "776": [
       "amazon",
-      "coupang"
+      "coupang",
+      "google"
     ],
     "777": [
       "bloomberg",
@@ -198,11 +222,12 @@
     ],
     "778": [
       "amazon",
+      "bloomberg",
       "doordash",
       "google",
       "meta",
-      "phonepe",
-      "uber",
+      "microsoft",
+      "salesforce",
       "weride"
     ],
     "779": [
@@ -210,55 +235,62 @@
       "bloomberg",
       "de-shaw",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "780": [
-      "amazon",
       "blackstone",
       "cloudflare",
       "coursera",
-      "goldman-sachs",
       "google",
       "j-p-morgan",
       "jpmorgan",
       "kla",
-      "kla-tencor",
+      "microsoft",
       "paypal",
+      "salesforce",
       "snap",
-      "snapchat",
-      "wayfair"
+      "virtu-financial"
     ],
     "781": [
       "amazon",
       "bloomberg",
       "cars24",
-      "cleartrip",
       "dp-world",
       "google",
+      "meta",
+      "microsoft",
       "wish"
     ],
     "782": [
-      "citadel",
-      "google"
+      "google",
+      "microsoft"
     ],
     "783": [
       "amazon",
       "google",
+      "meta",
       "wix"
     ],
     "784": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tiktok",
       "yelp"
     ],
     "785": [
       "amazon",
+      "apple",
       "bloomberg",
       "google",
       "lime",
-      "pinterest",
+      "linkedin",
+      "meta",
+      "microsoft",
       "samsung",
       "tiktok",
       "uber"
@@ -272,25 +304,28 @@
       "amazon",
       "apple",
       "bloomberg",
-      "cloudera",
-      "coupang",
+      "cisco",
       "expedia",
       "flipkart",
       "google",
       "htc",
-      "makemytrip",
+      "intuit",
+      "meta",
+      "microsoft",
+      "oracle",
       "snap",
-      "snapchat",
       "snowflake",
       "stripe",
       "tiktok",
-      "uber",
-      "walmart-labs"
+      "uber"
     ],
     "788": [
       "amazon",
       "arista-networks",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "789": [
@@ -300,20 +335,25 @@
     "790": [
       "amazon",
       "bloomberg",
-      "google"
+      "goldman-sachs",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "791": [
       "amazon",
       "bloomberg",
       "google",
       "meta",
-      "snapchat"
+      "microsoft"
     ],
     "792": [
       "amazon",
       "blend",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "spinny",
       "uber",
       "visa"
@@ -323,7 +363,7 @@
     ],
     "794": [
       "amazon",
-      "tiktok"
+      "microsoft"
     ],
     "795": [
       "adobe",
@@ -332,13 +372,15 @@
       "uber"
     ],
     "796": [
-      "accenture",
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "natwest",
+      "netapp",
       "oracle",
-      "rivian",
+      "roblox",
       "tcs",
       "wells-fargo",
       "zoho"
@@ -347,12 +389,15 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "netflix"
     ],
     "799": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tiktok"
     ],
     "800": [
@@ -361,28 +406,34 @@
     "801": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "802": [
       "amazon",
       "bloomberg",
+      "citadel",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "803": [
       "google",
-      "snap",
-      "snapchat"
+      "phonepe",
+      "snap"
     ],
     "804": [
       "amazon",
+      "google",
       "wix"
     ],
     "805": [
       "amazon",
       "deutsche-bank",
       "google",
-      "tcs"
+      "meesho",
+      "microsoft"
     ],
     "806": [
       "google",
@@ -390,6 +441,7 @@
     ],
     "807": [
       "google",
+      "meta",
       "rivian"
     ],
     "808": [
@@ -398,18 +450,15 @@
       "google"
     ],
     "809": [
-      "cisco",
       "google"
     ],
     "810": [
       "garena",
-      "google",
       "hashedin"
     ],
     "811": [
       "google",
-      "karat",
-      "peloton",
+      "microsoft",
       "roblox",
       "wix"
     ],
@@ -424,25 +473,25 @@
     ],
     "814": [
       "amazon",
-      "hulu"
+      "google",
+      "hulu",
+      "meta",
+      "microsoft"
     ],
     "815": [
       "amazon",
       "bitgo",
       "bloomberg",
-      "citadel",
-      "coupang",
       "deltax",
-      "goldman-sachs",
       "google",
       "info-edge",
+      "meta",
+      "microsoft",
       "oracle",
       "phonepe",
       "pinterest",
       "salesforce",
-      "shopee",
       "snap",
-      "snapchat",
       "tiktok",
       "uber",
       "walmart-labs"
@@ -453,18 +502,21 @@
     "817": [
       "amazon",
       "bloomberg",
-      "google",
-      "uber"
+      "google"
     ],
     "818": [
+      "amazon",
       "anduril",
       "google",
       "turing"
     ],
     "819": [
       "amazon",
+      "bloomberg",
       "datadog",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "820": [
       "apple"
@@ -472,7 +524,9 @@
     "821": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft",
+      "snowflake"
     ],
     "822": [
       "google"
@@ -482,17 +536,19 @@
       "google"
     ],
     "824": [
-      "apple",
       "meta",
+      "microsoft",
       "uber"
     ],
     "825": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "826": [
       "amazon",
       "doordash",
       "google",
+      "meta",
       "netease"
     ],
     "827": [
@@ -502,12 +558,13 @@
       "bloomberg",
       "doordash",
       "google",
+      "linkedin",
+      "media-net",
       "medianet",
-      "meesho",
       "meta",
+      "microsoft",
       "moloco",
       "snap",
-      "snapchat",
       "snowflake",
       "tiktok",
       "uber",
@@ -519,19 +576,18 @@
     ],
     "829": [
       "airbnb",
-      "citadel",
+      "cognizant",
       "de-shaw",
       "google",
+      "microsoft",
       "oracle",
-      "tiktok",
-      "zoho"
+      "tiktok"
     ],
     "830": [
       "google"
     ],
     "831": [
       "google",
-      "salesforce",
       "twitter",
       "x"
     ],
@@ -539,7 +595,8 @@
       "amazon",
       "bloomberg",
       "google",
-      "ibm"
+      "meta",
+      "microsoft"
     ],
     "833": [
       "bloomberg",
@@ -547,39 +604,54 @@
     ],
     "834": [
       "amazon",
+      "bloomberg",
       "google",
-      "mathworks",
-      "media-net",
+      "meta",
+      "microsoft",
       "phonepe"
     ],
     "835": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "836": [
       "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
       "qualcomm"
     ],
     "837": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "838": [
       "amazon",
       "anduril",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "839": [
       "amazon",
-      "apple",
       "doordash",
-      "google"
+      "google",
+      "meta"
     ],
     "840": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "microsoft"
     ],
     "841": [
       "amazon",
@@ -587,6 +659,8 @@
       "cadence",
       "google",
       "graviton",
+      "meta",
+      "microsoft",
       "oracle",
       "snowflake"
     ],
@@ -601,30 +675,29 @@
       "dropbox",
       "general-motors",
       "google",
-      "verily",
+      "meta",
+      "microsoft",
       "verkada"
     ],
     "844": [
       "agoda",
       "amazon",
       "bloomberg",
-      "chewy",
       "goldman-sachs",
       "google",
-      "ibm",
+      "meta",
+      "microsoft",
       "microstrategy",
-      "oracle",
       "roku",
       "salesforce",
-      "wayfair",
       "wells-fargo"
     ],
     "845": [
       "amazon",
-      "databricks",
       "faire",
       "google",
       "ibm",
+      "meta",
       "oracle",
       "sofi",
       "tiktok"
@@ -633,19 +706,26 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "visa"
     ],
     "847": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "848": [
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "849": [
+      "adobe",
       "amazon",
       "apple",
+      "bloomberg",
       "google",
       "roblox",
       "samsung",
@@ -659,15 +739,22 @@
     ],
     "851": [
       "amazon",
-      "de-shaw",
-      "paypal"
-    ],
-    "852": [
-      "accenture",
-      "amazon",
       "bloomberg",
       "de-shaw",
+      "flipkart",
+      "meta",
+      "microsoft",
+      "paypal",
+      "phonepe"
+    ],
+    "852": [
+      "amazon",
+      "bloomberg",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
+      "paypay",
       "qualcomm",
       "tcs"
     ],
@@ -677,10 +764,11 @@
       "bny-mellon",
       "goldman-sachs",
       "google",
-      "infosys",
+      "meta",
+      "microsoft",
       "nutanix",
+      "phonepe",
       "ripple",
-      "snapchat",
       "waymo"
     ],
     "854": [
@@ -692,6 +780,7 @@
       "apple",
       "google",
       "quora",
+      "salesforce",
       "samsung",
       "uber"
     ],
@@ -699,12 +788,16 @@
       "amazon",
       "bloomberg",
       "google",
-      "snapchat",
+      "meta",
       "tiktok"
     ],
     "857": [
       "amazon",
-      "google"
+      "apple",
+      "bloomberg",
+      "google",
+      "microsoft",
+      "teradata"
     ],
     "858": [
       "amazon",
@@ -714,13 +807,17 @@
       "amazon",
       "doordash",
       "google",
+      "meta",
       "zoho"
     ],
     "860": [
       "amazon",
       "bloomberg",
       "google",
-      "zalando",
+      "infosys",
+      "meta",
+      "microsoft",
+      "tcs",
       "zoho"
     ],
     "861": [
@@ -731,47 +828,61 @@
     "862": [
       "amazon",
       "bloomberg",
+      "devrev",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "phonepe",
+      "salesforce"
     ],
     "863": [
       "amazon",
       "apple",
       "bloomberg",
-      "flipkart",
+      "de-shaw",
       "google",
+      "josh-technology",
+      "linkedin",
       "meta",
+      "microsoft",
       "nvidia",
       "okta",
       "ola-cabs",
       "oracle",
       "salesforce",
+      "sprinklr",
       "tiktok",
-      "wix"
+      "wix",
+      "zepto"
     ],
     "864": [
       "adobe",
       "airbnb",
+      "amazon",
       "google",
-      "pinterest",
+      "phonepe",
       "roku",
       "uber"
     ],
     "865": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "866": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "867": [
       "amazon",
-      "apple",
       "bloomberg",
       "consultadd",
       "google",
+      "meta",
+      "microsoft",
       "verkada"
     ],
     "868": [
@@ -779,47 +890,53 @@
       "bloomberg",
       "ebay",
       "google",
+      "microsoft",
       "twitter",
       "x"
     ],
     "869": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "870": [
-      "amazon",
+      "google",
       "palo-alto-networks",
-      "point72",
+      "squarepoint-capital",
       "walmart-labs"
     ],
     "871": [
       "amazon",
       "bloomberg",
       "de-shaw",
-      "goldman-sachs",
       "google",
+      "infosys",
+      "microsoft",
       "uber",
       "waymo"
     ],
     "872": [
       "amazon",
+      "bloomberg",
       "google",
-      "snowflake"
+      "meta"
     ],
     "873": [
       "amazon",
       "baidu",
       "bloomberg",
       "goldman-sachs",
-      "google"
+      "google",
+      "microsoft"
     ],
     "874": [
       "amazon",
       "apple",
       "google",
       "jane-street",
-      "phonepe",
+      "microsoft",
       "shopify"
     ],
     "875": [
@@ -832,39 +949,39 @@
       "autodesk",
       "bloomberg",
       "citadel",
-      "de-shaw",
+      "coupang",
       "doordash",
       "expedia",
       "flipkart",
       "goldman-sachs",
       "google",
       "hashedin",
+      "ibm",
       "infosys",
       "josh-technology",
       "linkedin",
       "meta",
       "microsoft",
       "netflix",
+      "nokia",
       "nvidia",
+      "okta",
       "oracle",
       "oyo",
       "palo-alto-networks",
       "paypal",
-      "phonepe",
       "quantiphi",
       "quince",
       "ripple",
       "salesforce",
       "snap",
-      "snapchat",
       "swiggy",
       "tcs",
       "tiktok",
       "trexquant",
       "turing",
       "uber",
-      "vmware",
-      "zepto"
+      "zoho"
     ],
     "876": [
       "accenture",
@@ -873,21 +990,24 @@
       "apple",
       "bloomberg",
       "google",
-      "intuit",
+      "ibm",
+      "meta",
+      "microsoft",
       "nvidia",
-      "qualcomm",
       "tcs",
       "walmart-labs"
     ],
     "877": [
       "amazon",
       "bloomberg",
-      "cisco",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "878": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "879": [
       "amazon",
@@ -896,57 +1016,57 @@
     "880": [
       "amazon",
       "bloomberg",
-      "national-instruments",
-      "phonepe"
+      "meta",
+      "national-instruments"
     ],
     "881": [
       "amazon",
-      "atlassian",
       "bloomberg",
-      "flipkart",
+      "cognizant",
+      "de-shaw",
       "google",
+      "ibm",
+      "meta",
+      "microsoft",
       "sigmoid",
       "snowflake",
-      "uipath"
+      "tcs",
+      "walmart-labs"
     ],
     "882": [
-      "amazon",
       "google",
-      "phonepe",
       "yugabyte"
     ],
     "883": [
       "google"
     ],
     "884": [
-      "amazon",
       "google"
     ],
     "885": [
-      "amazon",
-      "apple",
       "bloomberg",
       "dataminr",
       "google",
-      "uber"
+      "meta"
     ],
     "886": [
       "amazon",
-      "coupang",
+      "bloomberg",
       "google",
       "linkedin",
-      "pinterest",
+      "meesho",
+      "meta",
+      "microsoft",
       "samsung",
       "snap",
-      "snapchat",
       "snowflake",
-      "tiktok",
-      "uber"
+      "tiktok"
     ],
     "887": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "tiktok"
     ],
     "888": [
@@ -954,17 +1074,20 @@
       "bloomberg",
       "fidessa",
       "google",
+      "meta",
+      "microsoft",
       "swiggy"
     ],
     "889": [
-      "amazon",
       "apple",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "890": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "892": [
       "amazon"
@@ -972,6 +1095,8 @@
     "894": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "nvidia",
       "salesforce"
     ],
@@ -983,6 +1108,8 @@
       "flipkart",
       "glovo",
       "google",
+      "meta",
+      "microsoft",
       "nutanix",
       "salesforce",
       "uber"
@@ -990,9 +1117,10 @@
     "896": [
       "amazon",
       "bloomberg",
+      "capital-one",
       "google",
-      "ozon",
-      "yandex"
+      "meta",
+      "ozon"
     ],
     "897": [
       "amazon",
@@ -1003,6 +1131,8 @@
       "bloomberg",
       "bny-mellon",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "899": [
@@ -1014,24 +1144,34 @@
       "google"
     ],
     "901": [
+      "adobe",
       "amazon",
       "bloomberg",
       "google",
+      "ibm",
       "indmoney",
-      "microsoft"
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "902": [
       "amazon",
       "google",
+      "microsoft",
       "tiktok"
     ],
     "904": [
       "adobe",
       "amazon",
       "bloomberg",
+      "expedia",
       "google",
+      "meta",
+      "microsoft",
       "netflix",
+      "salesforce",
       "servicenow",
+      "tcs",
       "tiktok",
       "zoho"
     ],
@@ -1041,7 +1181,9 @@
       "couchbase",
       "ebay",
       "google",
-      "tcs"
+      "meta",
+      "microsoft",
+      "zoho"
     ],
     "906": [
       "google"
@@ -1049,13 +1191,15 @@
     "907": [
       "accenture",
       "amazon",
-      "apple",
       "avito",
       "bloomberg",
+      "cashfree",
       "flipkart",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
       "morgan-stanley",
-      "phonepe",
       "sprinklr",
       "tiktok",
       "zs-associates"
@@ -1068,30 +1212,32 @@
     "909": [
       "amazon",
       "anduril",
-      "apple",
       "bloomberg",
-      "cisco",
       "goldman-sachs",
       "google",
-      "phonepe",
-      "pinterest",
+      "meta",
+      "microsoft",
       "tesla",
       "tiktok",
       "zomato"
     ],
     "910": [
       "adobe",
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "911": [
       "bloomberg",
-      "flipkart",
       "google"
     ],
     "913": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "microsoft"
     ],
     "914": [
+      "amazon",
       "google"
     ],
     "915": [
@@ -1101,11 +1247,16 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "zoho"
     ],
     "917": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "snowflake",
       "tanium"
     ],
@@ -1115,58 +1266,75 @@
       "bloomberg",
       "goldman-sachs",
       "google",
+      "infosys",
+      "makemytrip",
+      "meta",
+      "microsoft",
       "sprinklr",
       "tiktok",
       "two-sigma"
     ],
     "919": [
-      "amazon",
       "google",
-      "phonepe"
+      "meta"
     ],
     "920": [
       "coursera",
-      "oracle"
+      "google",
+      "oracle",
+      "servicenow"
     ],
     "921": [
       "amazon",
       "bloomberg",
       "google",
+      "ibm",
       "meta",
+      "microsoft",
       "siemens"
     ],
     "922": [
       "amazon",
       "bloomberg",
       "couchbase",
-      "google"
+      "google",
+      "microsoft"
     ],
     "923": [
       "amazon",
       "google",
+      "meta",
       "quora"
     ],
     "924": [
+      "akuna-capital",
       "amazon",
       "bny-mellon",
       "doordash",
       "dropbox",
       "google",
+      "microsoft",
       "ncr",
       "salesforce",
+      "squarepoint-capital",
       "tiktok",
-      "uber"
+      "visa",
+      "zomato"
     ],
     "925": [
+      "amazon",
       "bloomberg",
       "google",
+      "linkedin",
+      "meta",
+      "microsoft",
       "zoho"
     ],
     "926": [
       "amazon",
       "expedia",
       "google",
-      "ibm"
+      "meta"
     ],
     "927": [
       "hotstar",
@@ -1174,21 +1342,24 @@
     ],
     "928": [
       "dropbox",
-      "uber"
+      "visa"
     ],
     "929": [
       "amazon",
       "google",
       "intuit",
       "josh-technology",
+      "microsoft",
       "wix"
     ],
     "930": [
       "amazon",
       "bloomberg",
+      "ey",
       "google",
-      "nvidia",
-      "tcs"
+      "meta",
+      "microsoft",
+      "nvidia"
     ],
     "931": [
       "amazon",
@@ -1197,35 +1368,41 @@
       "dream11",
       "goldman-sachs",
       "google",
-      "intuit"
+      "meta",
+      "microsoft"
     ],
     "932": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "933": [
       "amazon",
-      "apple",
       "bloomberg",
       "databricks",
       "google",
+      "meta",
+      "microsoft",
       "roblox",
       "yandex"
     ],
     "934": [
       "amazon",
+      "bloomberg",
       "bytedance",
       "coupang",
-      "docusign",
       "flipkart",
       "goldman-sachs",
       "google",
       "mckinsey",
+      "meta",
+      "microsoft",
       "salesforce",
+      "snowflake",
       "tesla",
       "tiktok",
-      "tower-research",
       "tower-research-capital",
       "uber"
     ],
@@ -1233,7 +1410,9 @@
       "amazon",
       "bloomberg",
       "bridgewater-associates",
+      "citadel",
       "google",
+      "meta",
       "whatnot"
     ],
     "936": [
@@ -1241,33 +1420,39 @@
     ],
     "937": [
       "amazon",
-      "google"
+      "meta",
+      "microsoft"
     ],
     "938": [
       "amazon",
       "bloomberg",
       "google",
-      "meta",
-      "yandex"
+      "meta"
     ],
     "939": [
-      "bytedance",
       "flipkart",
       "google",
+      "meta",
+      "microsoft",
       "snap",
-      "snapchat",
       "verily",
       "waymo"
     ],
     "940": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "941": [
       "amazon",
       "bloomberg",
       "checkpoint",
       "google",
+      "ibm",
+      "meta",
+      "microsoft",
       "tiktok"
     ],
     "942": [
@@ -1276,42 +1461,45 @@
       "google"
     ],
     "943": [
-      "de-shaw",
       "google"
     ],
     "944": [
       "amazon",
       "garmin",
-      "google"
+      "google",
+      "meta"
     ],
     "945": [
       "amazon",
       "coursera",
       "goldman-sachs",
-      "google",
-      "paypal",
       "tiktok",
       "zscaler"
     ],
     "946": [
       "amazon",
       "google",
-      "sprinklr"
+      "linkedin",
+      "meta",
+      "microsoft"
     ],
     "947": [
       "amazon",
       "bloomberg",
       "google",
+      "media-net",
       "medianet",
+      "meta",
+      "microsoft",
       "phonepe",
       "snap",
-      "snowflake",
-      "tekion"
+      "snowflake"
     ],
     "948": [
       "amazon",
-      "flexport",
-      "google"
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "949": [
       "liveramp",
@@ -1320,15 +1508,16 @@
     "950": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "951": [
-      "amazon",
-      "anduril",
-      "google"
+      "google",
+      "microsoft"
     ],
     "952": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "953": [
       "amazon",
@@ -1336,6 +1525,7 @@
       "apple",
       "bloomberg",
       "google",
+      "meta",
       "uber",
       "wix"
     ],
@@ -1349,8 +1539,9 @@
     ],
     "956": [
       "amazon",
-      "atlassian",
       "google",
+      "microsoft",
+      "samsung",
       "tcs"
     ],
     "957": [
@@ -1359,11 +1550,12 @@
     "958": [
       "amazon",
       "google",
-      "lyft"
+      "lyft",
+      "meta",
+      "microsoft"
     ],
     "959": [
       "amazon",
-      "bloomberg",
       "google",
       "tiktok",
       "uber"
@@ -1377,26 +1569,26 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "zoho"
     ],
     "962": [
-      "accenture",
       "amazon",
-      "bloomberg",
       "de-shaw",
       "google",
+      "josh-technology",
+      "microsoft",
       "tiktok",
       "zepto"
     ],
     "963": [
-      "google",
-      "verily"
+      "google"
     ],
     "964": [
-      "snap",
-      "snapchat"
+      "snap"
     ],
     "965": [
+      "amazon",
       "box",
       "google",
       "twilio"
@@ -1406,6 +1598,8 @@
       "bloomberg",
       "google",
       "grammarly",
+      "meta",
+      "microsoft",
       "thumbtack"
     ],
     "967": [
@@ -1426,8 +1620,12 @@
       "google",
       "graviton",
       "mathworks",
+      "meta",
+      "microsoft",
       "nutanix",
-      "phonepe",
+      "oracle",
+      "uber",
+      "uipath",
       "zeta"
     ],
     "969": [
@@ -1436,9 +1634,10 @@
       "square"
     ],
     "972": [
-      "google"
+      "microsoft"
     ],
     "973": [
+      "airbnb",
       "amazon",
       "apple",
       "asana",
@@ -1448,11 +1647,10 @@
       "google",
       "linkedin",
       "meta",
+      "microsoft",
       "oracle",
       "plaid",
       "salesforce",
-      "snap",
-      "snapchat",
       "swiggy",
       "whatnot",
       "wix"
@@ -1460,12 +1658,13 @@
     "974": [
       "amazon",
       "bloomberg",
-      "citadel",
       "google",
+      "hashedin",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "tiktok",
       "uber",
-      "visa",
       "yandex"
     ],
     "975": [
@@ -1477,19 +1676,21 @@
       "amazon",
       "bloomberg",
       "c3-ai",
-      "google"
+      "google",
+      "meta"
     ],
     "977": [
       "accenture",
       "adobe",
-      "agoda",
       "amazon",
       "bloomberg",
       "crowdstrike",
       "deutsche-bank",
       "google",
+      "infosys",
       "instacart",
       "meta",
+      "microsoft",
       "ozon",
       "tcs",
       "uber",
@@ -1498,15 +1699,16 @@
     ],
     "978": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "979": [
       "amazon",
       "bloomberg",
       "goldman-sachs",
       "google",
-      "phonepe",
-      "tcs",
+      "meta",
+      "microsoft",
       "zeta"
     ],
     "980": [
@@ -1515,15 +1717,17 @@
       "databricks",
       "goldman-sachs",
       "google",
-      "pinterest"
+      "meta",
+      "microsoft"
     ],
     "981": [
-      "airbnb",
       "amazon",
       "anduril",
       "apple",
       "axon",
       "bloomberg",
+      "cisco",
+      "citadel",
       "cockroach-labs",
       "coinbase",
       "compass",
@@ -1535,35 +1739,42 @@
       "google",
       "gusto",
       "instacart",
+      "liveramp",
       "lyft",
+      "meta",
+      "microsoft",
       "mongodb",
       "netflix",
       "openai",
       "oracle",
       "ramp-2",
-      "salesforce",
+      "rippling",
       "snowflake",
       "tiktok",
       "uber",
       "verkada",
-      "vmware"
+      "vmware",
+      "walmart-labs"
     ],
     "982": [
       "flipkart",
+      "google",
       "philips"
     ],
     "983": [
       "adobe",
       "amazon",
       "bloomberg",
+      "epam-systems",
       "google",
       "grab",
-      "intuit",
+      "infosys",
+      "meta",
+      "microsoft",
       "roku",
       "tiktok",
       "turing",
-      "uber",
-      "zepto"
+      "uber"
     ],
     "984": [
       "amazon",
@@ -1580,26 +1791,25 @@
       "doordash",
       "google",
       "meta",
+      "microsoft",
       "mixpanel",
       "nuro",
-      "uber",
       "verkada",
       "yandex"
     ],
     "987": [
       "amazon",
-      "bitgo",
       "bloomberg",
-      "deliveroo",
       "doordash",
       "google",
       "meta",
+      "microsoft",
       "oracle",
       "roku",
       "salesforce",
       "samsung",
-      "uber",
-      "walmart-labs"
+      "tcs",
+      "uber"
     ],
     "988": [
       "amazon",
@@ -1608,12 +1818,14 @@
     "989": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "990": [
       "amazon",
       "clevertap",
       "google",
+      "meta",
       "sumo-logic",
       "sumologic",
       "uipath"
@@ -1621,16 +1833,20 @@
     "991": [
       "bloomberg",
       "google",
-      "millennium",
+      "microsoft",
       "nutanix",
+      "samsung",
       "zopsmart"
     ],
     "992": [
       "amazon",
       "bloomberg",
+      "capital-one",
       "google",
-      "morgan-stanley",
-      "oracle",
+      "hashedin",
+      "infosys",
+      "meta",
+      "microsoft",
       "roblox",
       "salesforce",
       "servicenow",
@@ -1644,7 +1860,7 @@
       "amazon",
       "bloomberg",
       "google",
-      "tiktok"
+      "meta"
     ],
     "994": [
       "adobe",
@@ -1654,7 +1870,8 @@
       "bloomberg",
       "bytedance",
       "c3-ai",
-      "citadel",
+      "cognizant",
+      "commvault",
       "databricks",
       "de-shaw",
       "doordash",
@@ -1664,9 +1881,13 @@
       "flipkart",
       "goldman-sachs",
       "google",
+      "ibm",
       "informatica",
+      "infosys",
       "intuit",
+      "linkedin",
       "lyft",
+      "meta",
       "microsoft",
       "moloco",
       "myntra",
@@ -1674,7 +1895,7 @@
       "openai",
       "oracle",
       "paypal",
-      "phonepe",
+      "pinterest",
       "rakuten",
       "roblox",
       "salesforce",
@@ -1687,19 +1908,16 @@
       "tiktok",
       "twitter",
       "uber",
-      "visa",
-      "vmware",
       "walmart-labs",
       "wix",
       "yandex",
-      "zepto",
-      "ziprecruiter",
       "zoho",
       "zoox"
     ],
     "995": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "996": [
       "apple",
@@ -1710,16 +1928,19 @@
       "arista-networks",
       "bloomberg",
       "google",
-      "turing"
+      "meta"
     ],
     "999": [
       "google",
+      "meta",
       "square"
     ],
     "1000": [
       "amazon",
       "de-shaw",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1001": [
       "dropbox"
@@ -1729,6 +1950,8 @@
       "bloomberg",
       "google",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "tripadvisor"
     ],
     "1003": [
@@ -1738,50 +1961,63 @@
       "adobe",
       "amazon",
       "bloomberg",
+      "capital-one",
+      "citadel",
+      "de-shaw",
+      "epam-systems",
       "expedia",
       "goldman-sachs",
       "google",
+      "ibm",
+      "infosys",
       "keeptruckin",
       "linkedin",
       "meta",
       "microsoft",
       "nutanix",
-      "oracle",
-      "roku",
       "salesforce",
       "tekion",
       "tiktok",
+      "visa",
       "yandex"
     ],
     "1005": [
       "amazon",
       "druva",
       "google",
+      "infosys",
       "uber"
     ],
     "1006": [
-      "amazon",
-      "bloomberg"
+      "meta",
+      "microsoft"
     ],
     "1007": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1008": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "lyft",
+      "meta",
+      "microsoft",
+      "salesforce"
     ],
     "1009": [
       "amazon",
       "bloomberg",
       "cloudera",
-      "google"
+      "google",
+      "meta"
     ],
     "1010": [
       "amazon",
       "atlassian",
-      "citrix",
+      "factset",
       "goldman-sachs",
       "google",
       "oracle",
@@ -1801,12 +2037,13 @@
       "flipkart",
       "goldman-sachs",
       "google",
+      "inmobi",
       "meta",
-      "mindtickle",
+      "microsoft",
       "myntra",
       "oracle",
+      "snap",
       "spinny",
-      "tiktok",
       "uber",
       "visa",
       "walmart-labs",
@@ -1814,20 +2051,19 @@
     ],
     "1012": [
       "google",
-      "ibm",
       "j-p-morgan",
       "jpmorgan"
     ],
     "1013": [
       "amazon",
-      "bloomberg",
       "google",
-      "turing"
+      "microsoft"
     ],
     "1014": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "nutanix",
       "wayfair"
     ],
@@ -1835,6 +2071,8 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1016": [
@@ -1844,60 +2082,74 @@
     "1017": [
       "airbnb",
       "boeing",
-      "google"
+      "google",
+      "linkedin"
     ],
     "1018": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1019": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft",
+      "qualcomm"
     ],
     "1020": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "uber"
     ],
     "1021": [
       "amazon",
       "bloomberg",
       "google",
+      "media-net",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1022": [
       "amazon",
       "bloomberg",
       "google",
-      "lime"
+      "lime",
+      "meta"
     ],
     "1023": [
       "compass",
       "google"
     ],
     "1024": [
+      "amazon",
       "anduril",
-      "google",
-      "verily"
+      "google"
     ],
     "1025": [
       "amazon",
-      "bloomberg",
       "google",
-      "tcs",
+      "meta",
+      "microsoft",
       "visa"
     ],
     "1026": [
       "amazon",
       "bloomberg",
-      "epam-systems",
-      "josh-technology"
+      "josh-technology",
+      "meta"
     ],
     "1027": [
       "amazon",
       "bloomberg",
       "google",
+      "infosys",
+      "microsoft",
       "snapdeal",
       "turing"
     ],
@@ -1905,25 +2157,33 @@
       "amazon",
       "bloomberg",
       "google",
-      "grammarly"
+      "grammarly",
+      "meta",
+      "microsoft"
     ],
     "1029": [
       "amazon",
       "bloomberg",
       "google",
+      "infosys",
+      "meta",
       "swiggy",
-      "syfe"
+      "syfe",
+      "tiktok"
     ],
     "1030": [
       "yahoo"
     ],
     "1031": [
-      "amazon"
+      "amazon",
+      "google",
+      "sprinklr"
     ],
     "1032": [
       "amazon",
       "google",
-      "jane-street"
+      "jane-street",
+      "meta"
     ],
     "1034": [
       "booking-com",
@@ -1932,38 +2192,41 @@
     ],
     "1035": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1036": [
       "amazon",
       "google",
+      "microsoft",
       "uipath"
     ],
     "1037": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1038": [
       "amazon",
-      "google",
-      "sap"
+      "apple",
+      "google"
     ],
     "1039": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "1041": [
       "airbnb",
       "amazon",
       "apple",
-      "bloomberg",
       "blue-origin",
-      "chewy",
       "goldman-sachs",
       "google",
-      "linkedin",
+      "microsoft",
       "tiktok",
-      "zscaler"
+      "walmart-labs"
     ],
     "1042": [
       "bloomberg",
@@ -1972,7 +2235,10 @@
     "1043": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "tiktok"
     ],
     "1044": [
       "amazon",
@@ -1980,29 +2246,36 @@
       "coupang",
       "goldman-sachs",
       "google",
+      "meta",
       "tiktok"
     ],
     "1046": [
       "amazon",
+      "apple",
       "bloomberg",
       "google",
+      "ibm",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "nvidia",
-      "oracle",
       "paypal",
-      "rippling",
       "salesforce",
+      "uber",
       "visa"
     ],
     "1047": [
       "amazon",
       "apple",
       "bloomberg",
+      "cisco",
       "deloitte",
       "fynd",
       "geico",
       "google",
       "grammarly",
+      "meta",
+      "microsoft",
       "oracle",
       "paytm",
       "ripple",
@@ -2013,39 +2286,51 @@
       "amazon",
       "atlassian",
       "bloomberg",
-      "citadel",
       "de-shaw",
       "google",
-      "mathworks",
+      "infosys",
+      "linkedin",
+      "meta",
+      "microsoft",
       "moloco",
       "paypal",
       "tekion",
       "two-sigma",
-      "verily",
       "wix"
     ],
     "1049": [
       "amazon",
-      "bloomberg",
-      "google"
+      "apple",
+      "google",
+      "infosys",
+      "meta"
     ],
     "1051": [
       "amazon",
       "bloomberg",
       "google",
       "ibm",
+      "meta",
+      "microsoft",
       "salesforce"
     ],
     "1052": [
       "amazon",
       "bloomberg",
+      "capital-one",
+      "google",
+      "ibm",
+      "meta",
+      "microsoft",
       "nutanix"
     ],
     "1053": [
+      "microsoft",
       "nvidia"
     ],
     "1054": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "1064": [
       "uber"
@@ -2063,14 +2348,14 @@
       "amazon",
       "bloomberg",
       "google",
-      "infosys",
-      "oracle",
-      "tiktok"
+      "meta",
+      "microsoft",
+      "oracle"
     ],
     "1072": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1073": [
       "grab"
@@ -2078,9 +2363,8 @@
     "1074": [
       "amazon",
       "google",
-      "media-net",
-      "snap",
-      "snapchat"
+      "meta",
+      "snap"
     ],
     "1078": [
       "google"
@@ -2088,16 +2372,24 @@
     "1079": [
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "oracle"
     ],
     "1080": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "1081": [
       "amazon",
+      "bloomberg",
       "bytedance",
       "factset",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft",
+      "paytm"
     ],
     "1085": [
       "amazon"
@@ -2120,7 +2412,8 @@
     "1089": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1090": [
       "google"
@@ -2133,30 +2426,31 @@
       "applied-intuition",
       "bloomberg",
       "databricks",
-      "goldman-sachs",
       "google",
-      "intuit",
       "meta",
+      "microsoft",
       "snap",
-      "snapchat",
       "tiktok",
-      "uber",
-      "yahoo"
+      "uber"
     ],
     "1092": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1094": [
       "amazon",
       "bloomberg",
+      "careem",
       "flipkart",
       "goldman-sachs",
       "google",
+      "infosys",
       "lyft",
-      "meesho",
       "meta",
+      "microsoft",
       "paytm",
       "zepto"
     ],
@@ -2164,10 +2458,14 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "oracle"
     ],
     "1096": [
-      "google"
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "1099": [
       "amazon"
@@ -2191,8 +2489,6 @@
     "1105": [
       "6sense",
       "amazon",
-      "bloomberg",
-      "flipkart",
       "google"
     ],
     "1106": [
@@ -2201,26 +2497,37 @@
       "bloomberg",
       "goldman-sachs",
       "google",
-      "hilabs"
+      "meta",
+      "microsoft"
     ],
     "1108": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "robinhood",
       "zoho"
     ],
     "1109": [
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "pinterest"
     ],
     "1110": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "pinterest"
     ],
     "1111": [
+      "amazon",
+      "bloomberg",
       "bloomreach",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1118": [
       "amazon"
@@ -2239,18 +2546,22 @@
       "bloomberg",
       "de-shaw",
       "google",
+      "meta",
       "walmart-labs"
     ],
     "1123": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1124": [
+      "google",
       "infosys",
       "netapp"
     ],
     "1125": [
+      "airbnb",
       "tcs"
     ],
     "1128": [
@@ -2261,16 +2572,16 @@
     "1129": [
       "amazon",
       "google",
+      "microsoft",
       "sprinklr"
     ],
     "1130": [
-      "bloomberg",
       "google",
-      "mathworks",
-      "phonepe"
+      "mathworks"
     ],
     "1131": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1133": [
       "amazon"
@@ -2284,38 +2595,41 @@
     "1136": [
       "amazon",
       "google",
+      "meta",
       "netflix",
       "snowflake",
       "tiktok",
       "uber"
     ],
     "1137": [
-      "accenture",
       "amazon",
       "bloomberg",
       "coursera",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1138": [
+      "atlassian",
       "google"
     ],
     "1139": [
       "amazon",
       "samsung",
-      "uber",
-      "zs-associates"
+      "uber"
     ],
     "1140": [
       "amazon",
-      "bloomberg",
       "google",
-      "uber"
+      "meta",
+      "microsoft"
     ],
     "1144": [
       "google"
     ],
     "1145": [
       "amazon",
+      "anduril",
       "google"
     ],
     "1146": [
@@ -2327,15 +2641,14 @@
       "deepmind",
       "goldman-sachs",
       "google",
+      "meta",
+      "microsoft",
       "mongodb",
       "netflix",
       "nutanix",
       "openai",
       "rubrik",
-      "snap",
-      "snapchat",
       "snowflake",
-      "stackadapt",
       "tiktok",
       "verkada"
     ],
@@ -2361,13 +2674,17 @@
       "google"
     ],
     "1154": [
+      "amazon",
       "google",
+      "meta",
       "zscaler"
     ],
     "1155": [
       "amazon",
+      "citadel",
       "coindcx",
-      "google"
+      "google",
+      "meta"
     ],
     "1156": [
       "google",
@@ -2381,21 +2698,31 @@
       "bloomberg",
       "google",
       "karat",
+      "meta",
+      "microsoft",
       "paypal"
     ],
     "1161": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1162": [
       "amazon",
       "google",
+      "hive",
+      "microsoft",
+      "tiktok",
       "uipath",
       "wix"
     ],
     "1163": [
       "amazon",
+      "google",
+      "ibm",
       "mathworks",
+      "microsoft",
       "qualcomm"
     ],
     "1165": [
@@ -2404,18 +2731,19 @@
     "1166": [
       "airbnb",
       "amazon",
-      "atlassian",
       "capital-one",
       "coinbase",
       "doordash",
       "google",
-      "oracle",
+      "meta",
+      "microsoft",
       "snowflake",
       "uber"
     ],
     "1167": [
       "amazon",
       "google",
+      "ibm",
       "j-p-morgan",
       "jpmorgan",
       "twitter",
@@ -2429,6 +2757,7 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "oracle",
       "stripe",
       "wix"
@@ -2461,7 +2790,6 @@
       "dropbox"
     ],
     "1180": [
-      "virtu",
       "virtu-financial"
     ],
     "1181": [
@@ -2474,6 +2802,7 @@
       "qualcomm"
     ],
     "1184": [
+      "amazon",
       "google"
     ],
     "1185": [
@@ -2483,25 +2812,30 @@
     "1186": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "two-sigma"
     ],
     "1189": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "wayfair"
     ],
     "1190": [
       "adobe",
-      "agoda",
       "amazon",
       "bloomberg",
-      "flipkart",
       "google",
+      "meta",
       "okta",
-      "oracle"
+      "oracle",
+      "tiktok"
     ],
     "1191": [
+      "amazon",
       "google"
     ],
     "1192": [
@@ -2510,76 +2844,89 @@
       "bloomberg",
       "flipkart",
       "google",
-      "kla-tencor",
-      "servicenow"
+      "inmobi",
+      "meta",
+      "microsoft",
+      "servicenow",
+      "walmart-labs"
     ],
     "1196": [
-      "virtu",
       "virtu-financial"
     ],
     "1197": [
       "amazon",
       "apple",
-      "bloomberg",
-      "citadel",
       "databricks",
+      "ebay",
       "google",
-      "imc",
       "linkedin",
+      "meta",
+      "microsoft",
       "nvidia",
       "oracle",
       "uber",
-      "verily",
       "waymo"
     ],
     "1198": [
-      "amazon"
+      "microsoft"
     ],
     "1199": [
       "google"
     ],
     "1200": [
       "agoda",
+      "akamai",
       "amazon",
       "audible",
       "bloomberg",
+      "cognizant",
       "google",
       "ibm",
       "j-p-morgan",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "nvidia",
       "oracle",
       "paycom",
       "paypal",
-      "salesforce"
+      "salesforce",
+      "walmart-labs"
     ],
     "1201": [
       "amazon",
       "american-express"
     ],
     "1202": [
+      "amazon",
       "bloomberg",
+      "goldman-sachs",
       "google",
+      "microsoft",
       "paypal",
       "phonepe",
-      "rubrik",
-      "uber"
+      "rubrik"
     ],
     "1203": [
       "amazon",
       "bloomberg",
-      "citadel",
-      "google"
+      "google",
+      "meta"
     ],
     "1207": [
       "amazon",
+      "apple",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1208": [
       "bloomberg",
       "ibm",
-      "jpmorgan"
+      "jpmorgan",
+      "mckinsey",
+      "microsoft"
     ],
     "1209": [
       "agoda",
@@ -2593,47 +2940,55 @@
       "google",
       "grammarly",
       "meta",
+      "microsoft",
       "morgan-stanley",
       "oracle",
       "paypal",
       "salesforce",
       "tiktok",
+      "twilio",
       "walmart-labs"
     ],
     "1210": [
       "kakao"
     ],
     "1213": [
-      "apple"
+      "meta"
     ],
     "1214": [
       "amazon"
     ],
     "1215": [
+      "ebay",
       "epic-systems"
     ],
     "1216": [
-      "amazon",
-      "meta",
-      "tiktok"
+      "meta"
     ],
     "1217": [
       "amazon",
       "bloomberg",
+      "infosys",
+      "meta",
+      "microsoft",
       "morgan-stanley"
     ],
     "1218": [
-      "google"
+      "google",
+      "meta"
     ],
     "1219": [
       "amazon",
       "goldman-sachs",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "1221": [
       "amazon",
       "google",
+      "infosys",
+      "meta",
       "salesforce"
     ],
     "1222": [
@@ -2658,6 +3013,7 @@
       "citadel",
       "datadog",
       "google",
+      "meta",
       "paypal",
       "sofi",
       "uber",
@@ -2670,12 +3026,13 @@
       "google"
     ],
     "1232": [
-      "amazon",
-      "datadog"
+      "amazon"
     ],
     "1233": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "nuro",
       "snowflake",
       "uber",
@@ -2688,11 +3045,15 @@
       "airbnb",
       "amazon",
       "bloomberg",
+      "bytedance",
       "docusign",
       "doordash",
       "goldman-sachs",
       "google",
-      "linkedin",
+      "infosys",
+      "meesho",
+      "meta",
+      "microsoft",
       "oracle",
       "palo-alto-networks",
       "phonepe",
@@ -2707,16 +3068,18 @@
       "weride"
     ],
     "1237": [
-      "google",
-      "tiktok"
+      "google"
     ],
     "1238": [
       "walmart-labs"
     ],
     "1239": [
+      "amazon",
       "google",
       "groww",
       "honey",
+      "meta",
+      "microsoft",
       "palo-alto-networks"
     ],
     "1240": [
@@ -2725,14 +3088,15 @@
       "google"
     ],
     "1243": [
-      "virtu",
       "virtu-financial"
     ],
     "1244": [
       "amazon",
       "bloomberg",
+      "citadel",
       "de-shaw",
       "google",
+      "pinterest",
       "uber",
       "wayfair"
     ],
@@ -2740,20 +3104,26 @@
       "amazon",
       "goldman-sachs",
       "google",
+      "meta",
+      "microsoft",
       "salesforce",
       "tiktok"
     ],
     "1247": [
+      "amazon",
       "goldman-sachs",
       "google",
       "j-p-morgan",
-      "jpmorgan"
+      "jpmorgan",
+      "microsoft"
     ],
     "1248": [
       "amazon",
       "bloomberg",
-      "deliveroo",
       "google",
+      "inmobi",
+      "meta",
+      "microsoft",
       "oracle",
       "roblox",
       "tiktok"
@@ -2765,16 +3135,16 @@
       "ge-digital",
       "google",
       "meta",
+      "microsoft",
       "oracle",
       "snap",
-      "snapchat",
-      "tiktok",
-      "walmart-labs"
+      "tiktok"
     ],
     "1250": [
+      "american-express",
       "dropbox",
       "google",
-      "jump-trading",
+      "microsoft",
       "nokia"
     ],
     "1252": [
@@ -2784,15 +3154,15 @@
       "grab"
     ],
     "1254": [
-      "amazon",
       "google",
+      "meta",
+      "microsoft",
       "oracle"
     ],
     "1255": [
       "amazon",
       "bloomberg",
-      "google",
-      "infosys"
+      "google"
     ],
     "1256": [
       "quora"
@@ -2802,7 +3172,6 @@
     ],
     "1258": [
       "cruise",
-      "cruise-automation",
       "moveworks",
       "rippling"
     ],
@@ -2810,7 +3179,9 @@
       "amazon"
     ],
     "1260": [
-      "amazon"
+      "amazon",
+      "bloomberg",
+      "google"
     ],
     "1261": [
       "amazon",
@@ -2821,7 +3192,9 @@
       "bloomberg",
       "de-shaw",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1263": [
       "google"
@@ -2831,30 +3204,30 @@
       "bloomberg",
       "google",
       "media-net",
-      "medianet"
+      "medianet",
+      "meta",
+      "microsoft"
     ],
     "1267": [
       "amazon",
       "bloomberg",
       "google",
-      "oracle"
+      "meta",
+      "microsoft"
     ],
     "1268": [
-      "adobe",
       "amazon",
       "anduril",
       "bloomberg",
       "citadel",
-      "coursera",
       "docusign",
       "doordash",
       "google",
       "j-p-morgan",
-      "meesho",
+      "meta",
+      "microsoft",
       "oracle",
       "paypal",
-      "salesforce",
-      "snapchat",
       "squarepoint-capital",
       "tiktok",
       "twilio",
@@ -2866,7 +3239,6 @@
       "google"
     ],
     "1271": [
-      "virtu",
       "virtu-financial"
     ],
     "1272": [
@@ -2881,18 +3253,26 @@
       "apple",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "zoho"
     ],
     "1277": [
       "amazon",
+      "american-express",
       "bloomberg",
+      "devrev",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1281": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "quora",
       "tcs"
     ],
@@ -2900,6 +3280,7 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "roblox"
     ],
     "1283": [
@@ -2911,7 +3292,8 @@
       "expedia",
       "google",
       "ibm",
-      "millennium",
+      "meta",
+      "microsoft",
       "oracle",
       "paypal"
     ],
@@ -2923,46 +3305,59 @@
     ],
     "1287": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1288": [
-      "amazon"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1289": [
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1290": [
       "amazon",
       "bloomberg",
       "google",
-      "mathworks",
+      "meta",
+      "microsoft",
       "nutanix",
       "oracle",
       "roblox"
     ],
     "1291": [
+      "amazon",
+      "bloomberg",
       "f5-networks",
-      "google"
+      "google",
+      "meta",
+      "zoho"
     ],
     "1292": [
       "amazon",
       "fractal-analytics",
-      "google",
-      "imc"
+      "google"
     ],
     "1293": [
       "adobe",
       "amazon",
       "appfolio",
       "bloomberg",
+      "cisco",
       "databricks",
+      "de-shaw",
       "google",
-      "imc",
+      "meta",
       "nuro",
       "pinterest",
       "snap",
-      "snapchat",
       "tiktok",
       "uber"
     ],
@@ -2970,6 +3365,8 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "quora",
       "tcs"
     ],
@@ -2979,20 +3376,24 @@
     ],
     "1297": [
       "amazon",
+      "arista-networks",
       "google",
       "hubspot",
+      "linkedin",
+      "meta",
+      "microsoft",
       "roblox",
       "salesforce"
     ],
     "1298": [
       "airbnb",
       "bloomberg",
-      "google",
-      "lyft"
+      "google"
     ],
     "1299": [
       "amazon",
       "google",
+      "meta",
       "zoho"
     ],
     "1300": [
@@ -3000,6 +3401,9 @@
       "google"
     ],
     "1301": [
+      "amazon",
+      "bloomberg",
+      "google",
       "samsung"
     ],
     "1302": [
@@ -3011,14 +3415,18 @@
       "amazon",
       "american-express",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1305": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "1306": [
       "amazon",
-      "pinterest",
+      "google",
+      "microsoft",
       "tanium"
     ],
     "1307": [
@@ -3027,38 +3435,42 @@
       "wells-fargo"
     ],
     "1309": [
-      "bloomberg",
       "google",
-      "oracle"
+      "microsoft",
+      "oracle",
+      "salesforce"
     ],
     "1310": [
       "airtel",
-      "amazon",
       "google"
     ],
     "1311": [
       "amazon",
       "bolt",
-      "guidewire"
+      "guidewire",
+      "microsoft"
     ],
     "1312": [
       "accenture",
       "amazon",
-      "goldman-sachs",
       "google",
+      "ibm",
+      "microsoft",
       "oracle"
     ],
     "1313": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1314": [
+      "amazon",
       "google",
       "visa"
     ],
     "1315": [
       "amazon",
       "josh-technology",
-      "salesforce"
+      "meta"
     ],
     "1316": [
       "google"
@@ -3067,10 +3479,12 @@
       "amazon",
       "google",
       "hrt",
-      "hudson-river-trading"
+      "hudson-river-trading",
+      "microsoft"
     ],
     "1318": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1319": [
       "akuna-capital",
@@ -3078,12 +3492,15 @@
       "bloomberg",
       "google",
       "ibm",
-      "intuit",
-      "mckinsey",
+      "meta",
+      "microsoft",
+      "paypal",
+      "phonepe",
       "salesforce"
     ],
     "1320": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1323": [
       "amazon",
@@ -3091,10 +3508,13 @@
       "google",
       "hrt",
       "hsbc",
-      "hudson-river-trading"
+      "hudson-river-trading",
+      "meta",
+      "microsoft"
     ],
     "1324": [
-      "guidewire"
+      "guidewire",
+      "microsoft"
     ],
     "1325": [
       "amazon",
@@ -3107,19 +3527,19 @@
       "amazon",
       "de-shaw",
       "google",
-      "intuit",
       "meesho",
+      "meta",
+      "microsoft",
       "morgan-stanley",
-      "rippling",
       "salesforce",
       "squarepoint-capital",
+      "tower-research-capital",
       "uber"
     ],
     "1328": [
       "dell",
       "expedia",
       "j-p-morgan",
-      "mathworks",
       "nvidia",
       "vmware",
       "workday"
@@ -3134,10 +3554,14 @@
       "agoda",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "1332": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "1333": [
       "yelp"
@@ -3145,27 +3569,35 @@
     "1334": [
       "amazon",
       "google",
+      "microsoft",
       "uber"
     ],
     "1335": [
       "amazon",
+      "atlassian",
       "google",
+      "infosys",
+      "microsoft",
       "salesforce",
-      "tiktok",
       "turvo"
     ],
     "1337": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1338": [
-      "akuna-capital"
+      "akuna-capital",
+      "google"
     ],
     "1339": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1340": [
       "amazon",
@@ -3176,31 +3608,45 @@
       "bloomberg",
       "google",
       "hrt",
-      "hudson-river-trading"
+      "hudson-river-trading",
+      "meta",
+      "microsoft"
     ],
     "1343": [
       "amazon",
+      "bloomberg",
       "goldman-sachs",
       "google",
-      "linkedin"
+      "linkedin",
+      "meta",
+      "microsoft"
     ],
     "1344": [
       "amazon",
       "aurora",
       "bloomberg",
       "epic-systems",
+      "fidelity",
       "google",
+      "meta",
+      "microsoft",
+      "salesforce",
       "siemens",
       "zoho"
     ],
     "1345": [
       "amazon",
-      "google"
+      "google",
+      "hashedin",
+      "meta",
+      "tiktok"
     ],
     "1346": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1347": [
       "amazon",
@@ -3209,33 +3655,39 @@
       "google",
       "ixl",
       "jpmorgan",
+      "microsoft",
       "oracle",
       "sofi",
       "twitter",
-      "x"
+      "x",
+      "yandex"
     ],
     "1348": [
-      "google",
       "intercom",
+      "microsoft",
       "twitter",
       "x"
     ],
     "1349": [
       "google",
+      "microsoft",
       "sap"
     ],
     "1351": [
       "amazon",
       "arista-networks",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1352": [
       "amazon",
-      "apple",
       "bloomberg",
       "bytedance",
       "google",
+      "meta",
+      "microsoft",
       "starbucks",
       "target",
       "tekion",
@@ -3248,10 +3700,12 @@
       "goldman-sachs",
       "google",
       "gopuff",
-      "instacart",
+      "meta",
+      "microsoft",
       "nvidia",
       "oracle",
       "paypal",
+      "salesforce",
       "snowflake",
       "tiktok",
       "uber",
@@ -3265,26 +3719,32 @@
       "amazon",
       "google",
       "j-p-morgan",
-      "mapbox"
+      "mapbox",
+      "microsoft"
     ],
     "1358": [
       "amazon",
       "bloomberg",
       "de-shaw",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "yandex"
     ],
     "1359": [
       "acko",
-      "doordash",
-      "google"
+      "doordash"
     ],
     "1360": [
       "amazon",
       "google",
+      "meta",
       "optiver"
     ],
     "1361": [
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1362": [
       "amazon"
@@ -3296,6 +3756,8 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1366": [
@@ -3304,42 +3766,39 @@
       "bloomberg",
       "coursera",
       "google",
+      "netapp",
       "tekion",
       "ziprecruiter"
     ],
     "1367": [
-      "amazon",
-      "bloomberg",
-      "google",
       "soundhound"
     ],
     "1368": [
       "amazon",
       "cleartrip",
-      "de-shaw",
       "docusign",
       "google",
-      "tcs",
+      "meta",
       "uber"
     ],
     "1370": [
       "akuna-capital",
-      "amazon",
       "google"
     ],
     "1371": [
-      "amazon",
-      "bloomberg",
-      "goldman-sachs",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1372": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "1373": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1374": [
       "google"
@@ -3347,14 +3806,20 @@
     "1376": [
       "amazon",
       "google",
-      "medianet"
+      "infosys",
+      "media-net",
+      "medianet",
+      "microsoft"
     ],
     "1377": [
-      "google"
+      "bloomberg",
+      "google",
+      "inmobi"
     ],
     "1380": [
       "amazon",
       "cisco",
+      "google",
       "oracle"
     ],
     "1381": [
@@ -3362,54 +3827,59 @@
       "cloudflare",
       "ebay",
       "google",
-      "imc",
-      "moloco"
+      "microsoft"
     ],
     "1382": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1383": [
       "amazon",
       "citrix",
-      "de-shaw",
-      "flipkart",
       "google",
+      "microsoft",
       "phonepe",
       "tiktok"
     ],
     "1385": [
+      "amazon",
       "bloomberg",
-      "google",
-      "uber",
-      "zepto"
+      "microsoft",
+      "uber"
     ],
     "1386": [
+      "amazon",
       "bloomberg",
       "geico",
+      "google",
       "linkedin",
-      "yandex"
+      "meta",
+      "microsoft"
     ],
     "1387": [
       "bloomberg",
       "google"
     ],
     "1388": [
-      "amazon",
-      "google"
+      "google",
+      "infosys"
     ],
     "1389": [
-      "amazon",
       "bloomberg",
       "google",
+      "meta",
       "visa"
     ],
     "1390": [
       "amazon",
       "bloomberg",
       "capital-one",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1391": [
       "google",
@@ -3419,50 +3889,57 @@
     "1392": [
       "amazon",
       "apple",
-      "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1394": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "zoho"
     ],
     "1395": [
       "amazon",
       "goldman-sachs",
       "google",
-      "ibm"
+      "meta"
     ],
     "1396": [
       "amazon",
       "axon",
       "bloomberg",
-      "goldman-sachs",
       "google",
+      "mercari",
       "rippling"
     ],
     "1397": [
-      "dunzo",
-      "google"
+      "dunzo"
     ],
     "1399": [
       "amazon",
       "bloomberg",
       "google",
-      "mercari"
+      "mercari",
+      "meta"
     ],
     "1400": [
-      "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "1401": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1402": [
-      "google"
+      "google",
+      "tcs",
+      "teradata"
     ],
     "1403": [
       "amazon",
@@ -3473,46 +3950,62 @@
       "geico",
       "general-motors",
       "google",
-      "grab"
+      "grab",
+      "meta",
+      "microsoft",
+      "toptal"
     ],
     "1405": [
       "amazon",
       "bloomberg",
-      "capgemini",
-      "geico",
       "google",
+      "microsoft",
       "tiktok",
       "wayfair"
     ],
     "1406": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1408": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1409": [
       "amazon"
     ],
     "1410": [
-      "amazon",
       "google",
       "oracle"
     ],
     "1411": [
       "amazon",
       "bloomberg",
+      "citadel",
       "fortinet",
-      "google"
+      "google",
+      "intuit",
+      "meta",
+      "microsoft"
     ],
     "1413": [
       "amazon",
+      "bloomberg",
       "dell",
       "expedia",
       "goldman-sachs",
       "google",
-      "swiggy"
+      "ibm",
+      "meta",
+      "microsoft",
+      "swiggy",
+      "yelp"
     ],
     "1414": [
       "google"
@@ -3520,7 +4013,9 @@
     "1415": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1416": [
       "google",
@@ -3541,16 +4036,21 @@
     ],
     "1422": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "1423": [
       "amazon",
       "bloomberg",
-      "de-shaw",
       "expedia",
       "factwise",
       "flipkart",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
+      "phonepe",
+      "roku",
       "sprinklr",
       "tiktok",
       "uber"
@@ -3559,7 +4059,8 @@
       "amazon",
       "bp",
       "google",
-      "liftoff"
+      "liftoff",
+      "meta"
     ],
     "1425": [
       "akuna-capital",
@@ -3569,7 +4070,8 @@
       "amazon",
       "bloomberg",
       "google",
-      "infosys",
+      "meta",
+      "microsoft",
       "wipro"
     ],
     "1432": [
@@ -3577,6 +4079,7 @@
       "bloomberg",
       "google",
       "mercari",
+      "meta",
       "trexquant"
     ],
     "1434": [
@@ -3586,41 +4089,49 @@
     ],
     "1436": [
       "amazon",
+      "meta",
       "yandex",
       "yelp"
     ],
     "1437": [
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1438": [
       "amazon",
-      "bloomberg",
       "capital-one",
-      "ebay",
       "google",
-      "moloco",
-      "nvidia",
+      "infosys",
+      "meta",
+      "microsoft",
+      "mongodb",
       "phonepe",
       "salesforce",
-      "sumo-logic",
       "uber",
       "visa",
       "yandex"
     ],
     "1439": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "1441": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1442": [
-      "google"
+      "google",
+      "meta"
     ],
     "1443": [
-      "amazon"
+      "amazon",
+      "cisco",
+      "meta",
+      "microsoft",
+      "phonepe"
     ],
     "1444": [
       "google"
@@ -3628,23 +4139,25 @@
     "1446": [
       "amazon",
       "bloomberg",
-      "goldman-sachs"
+      "goldman-sachs",
+      "meta"
     ],
     "1447": [
       "google"
     ],
     "1448": [
       "amazon",
-      "docusign",
-      "goldman-sachs",
       "google",
-      "josh-technology"
+      "josh-technology",
+      "meta",
+      "microsoft"
     ],
     "1449": [
       "google"
     ],
     "1451": [
-      "expedia"
+      "expedia",
+      "microsoft"
     ],
     "1452": [
       "datadog",
@@ -3653,12 +4166,16 @@
     "1455": [
       "amazon",
       "google",
+      "microsoft",
       "yelp"
     ],
     "1456": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "1457": [
       "amazon",
@@ -3667,20 +4184,25 @@
     "1458": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1460": [
-      "amazon",
-      "bloomberg"
+      "bloomberg",
+      "meta"
     ],
     "1461": [
       "amazon",
       "google",
-      "grammarly"
+      "grammarly",
+      "meta",
+      "microsoft"
     ],
     "1462": [
       "amazon",
       "google",
+      "meta",
       "tiktok",
       "uber"
     ],
@@ -3688,17 +4210,20 @@
       "amazon",
       "flipkart",
       "google",
-      "rubrik",
+      "meta",
+      "microsoft",
       "sprinklr"
     ],
     "1464": [
       "amazon",
       "bloomberg",
-      "cisco",
       "google",
       "j-p-morgan",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "samsung",
+      "tcs",
       "yandex"
     ],
     "1465": [
@@ -3710,12 +4235,16 @@
     "1466": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "tiktok"
     ],
     "1470": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "morgan-stanley"
     ],
     "1471": [
@@ -3725,19 +4254,17 @@
       "amazon",
       "apple",
       "bloomberg",
-      "cisco",
-      "doordash",
+      "chime",
       "goldman-sachs",
       "google",
-      "roblox",
+      "microsoft",
       "rokt",
-      "snap",
-      "snapchat",
       "snowflake",
       "uber"
     ],
     "1473": [
       "google",
+      "linkedin",
       "paypal"
     ],
     "1475": [
@@ -3745,15 +4272,19 @@
       "bloomberg",
       "dream11",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "1476": [
-      "google",
       "info-edge",
       "nuro"
     ],
     "1477": [
-      "google"
+      "amazon",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1478": [
       "amazon",
@@ -3765,13 +4296,14 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1481": [
       "amazon",
       "fivetran",
       "google",
-      "ibm",
       "j-p-morgan",
       "morgan-stanley",
       "oracle",
@@ -3784,14 +4316,19 @@
       "barclays",
       "bloomberg",
       "flipkart",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "phonepe"
     ],
     "1483": [
       "amazon",
+      "bloomberg",
       "goldman-sachs",
       "google"
     ],
     "1486": [
+      "amazon",
       "google",
       "walmart-labs"
     ],
@@ -3802,31 +4339,34 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "mongodb",
       "oracle",
       "trend-micro"
     ],
     "1489": [
       "amazon",
       "google",
+      "meta",
       "uber"
     ],
     "1491": [
-      "bloomberg",
+      "google",
       "netsuite"
     ],
     "1492": [
       "amazon",
-      "bloomberg",
       "expedia",
       "google",
-      "ibm",
-      "oracle",
-      "tcs"
+      "meta",
+      "microsoft"
     ],
     "1493": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs",
       "vk",
       "yandex"
@@ -3845,15 +4385,17 @@
       "6sense",
       "amazon",
       "bloomberg",
-      "devrev",
       "google",
-      "tcs",
-      "visa"
+      "meta",
+      "microsoft"
     ],
     "1498": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "1499": [
       "google"
@@ -3861,7 +4403,10 @@
     "1502": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "1503": [
       "google"
@@ -3869,17 +4414,16 @@
     "1504": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1507": [
       "adobe",
       "celigo",
       "expedia",
-      "oracle",
       "twilio"
     ],
     "1508": [
-      "amazon",
       "bloomberg",
       "google"
     ],
@@ -3888,33 +4432,33 @@
       "google"
     ],
     "1512": [
-      "accenture",
       "amazon",
       "bloomberg",
       "google",
       "htc",
-      "sony",
-      "tcs",
-      "zoho"
+      "meta",
+      "microsoft",
+      "sony"
     ],
     "1513": [
       "amazon",
-      "google"
+      "google",
+      "ibm"
     ],
     "1514": [
       "amazon",
-      "google",
-      "samsung"
+      "google"
     ],
     "1515": [
       "citadel"
     ],
     "1518": [
-      "accenture",
       "amazon",
       "bloomberg",
       "google",
-      "hilabs",
+      "ibm",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1519": [
@@ -3922,20 +4466,27 @@
       "uber"
     ],
     "1520": [
-      "amazon"
+      "amazon",
+      "google",
+      "microsoft"
     ],
     "1521": [
       "american-express"
     ],
     "1523": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "1524": [
       "amazon",
-      "bloomberg",
       "directi",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1525": [
       "amazon",
@@ -3945,45 +4496,54 @@
       "amazon",
       "dream11",
       "google",
-      "oracle"
+      "ibm",
+      "infosys",
+      "microsoft",
+      "oracle",
+      "sprinklr"
     ],
     "1528": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1529": [
       "amazon",
-      "ibm",
       "j-p-morgan",
       "jpmorgan",
+      "microsoft",
       "morgan-stanley",
       "visa"
     ],
     "1530": [
-      "bytedance",
       "google",
       "tiktok"
     ],
     "1531": [
       "amazon",
       "github",
-      "google",
+      "microsoft",
       "toptal"
     ],
     "1534": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "turvo"
     ],
     "1535": [
       "directi",
       "goldman-sachs",
-      "jpmorgan"
+      "jpmorgan",
+      "microsoft"
     ],
     "1537": [
+      "amazon",
       "google",
-      "intuit",
-      "mindtickle"
+      "microsoft",
+      "mindtickle",
+      "phonepe",
+      "zomato"
     ],
     "1539": [
       "amazon",
@@ -3991,8 +4551,9 @@
       "google",
       "ibm",
       "meta",
-      "morgan-stanley",
+      "microsoft",
       "oracle",
+      "tcs",
       "tiktok"
     ],
     "1540": [
@@ -4000,22 +4561,28 @@
     ],
     "1541": [
       "amazon",
+      "bloomberg",
       "google",
-      "j-p-morgan"
+      "j-p-morgan",
+      "meta",
+      "microsoft"
     ],
     "1542": [
+      "bloomberg",
       "directi"
     ],
     "1544": [
       "amazon",
       "blackstone",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1545": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1546": [
       "google"
@@ -4025,15 +4592,18 @@
       "bloomberg",
       "cyware",
       "google",
+      "infosys",
       "line",
-      "oracle",
-      "phonepe"
+      "meta",
+      "microsoft"
     ],
     "1550": [
       "amazon",
       "bloomberg",
       "dji",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1551": [
       "amazon",
@@ -4044,17 +4614,21 @@
       "flipkart",
       "goldman-sachs",
       "google",
-      "phonepe",
+      "meta",
+      "microsoft",
       "roblox",
       "salesforce",
-      "uber"
+      "tcs"
     ],
     "1553": [
+      "amazon",
       "google"
     ],
     "1557": [
       "airbnb",
-      "google"
+      "anduril",
+      "google",
+      "meta"
     ],
     "1558": [
       "amazon"
@@ -4062,6 +4636,8 @@
     "1559": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "nutanix",
       "weride"
     ],
@@ -4070,13 +4646,15 @@
       "syfe"
     ],
     "1561": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "1562": [
       "google"
     ],
     "1563": [
-      "google"
+      "google",
+      "infosys"
     ],
     "1566": [
       "hrt",
@@ -4084,27 +4662,28 @@
     ],
     "1567": [
       "amazon",
-      "arcesium"
+      "arcesium",
+      "google"
     ],
     "1568": [
-      "amazon",
       "argo-ai",
-      "bloomberg",
       "google"
     ],
     "1569": [
-      "de-shaw",
+      "bloomberg",
       "google"
     ],
     "1572": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "yandex"
     ],
     "1574": [
       "amazon",
       "bloomberg",
-      "de-shaw",
       "goldman-sachs",
       "google",
       "razorpay",
@@ -4113,9 +4692,12 @@
     ],
     "1578": [
       "amazon",
-      "bloomberg"
+      "bloomberg",
+      "microsoft"
     ],
     "1579": [
+      "bloomberg",
+      "de-shaw",
       "google",
       "uber"
     ],
@@ -4131,8 +4713,10 @@
     "1584": [
       "amazon",
       "directi",
-      "flipkart",
       "google",
+      "ibm",
+      "meta",
+      "microsoft",
       "nutanix",
       "paypay",
       "tiktok",
@@ -4154,29 +4738,34 @@
       "amazon",
       "bloomberg",
       "google",
-      "phonepe",
-      "samsung"
+      "meta",
+      "microsoft",
+      "phonepe"
     ],
     "1591": [
       "google"
     ],
     "1592": [
+      "bloomberg",
       "google"
     ],
     "1593": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1594": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1595": [
       "google"
     ],
     "1598": [
-      "mercari"
+      "mercari",
+      "meta"
     ],
     "1599": [
       "peak6"
@@ -4190,12 +4779,16 @@
     ],
     "1603": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tesla",
       "uber",
       "valve"
     ],
     "1604": [
+      "ibm",
       "karat",
       "snowflake",
       "stripe",
@@ -4208,20 +4801,20 @@
     "1606": [
       "amazon",
       "apple",
-      "capital-one",
-      "cisco",
       "citadel",
-      "google",
       "wish"
     ],
     "1608": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1609": [
       "amazon",
-      "bloomberg"
+      "bloomberg",
+      "meta"
     ],
     "1610": [
       "amazon",
@@ -4235,7 +4828,7 @@
       "bloomberg",
       "expedia",
       "google",
-      "mckinsey",
+      "microsoft",
       "oracle",
       "servicenow"
     ],
@@ -4244,6 +4837,9 @@
       "bloomberg",
       "google",
       "intel",
+      "meta",
+      "microsoft",
+      "rippling",
       "tcs"
     ],
     "1616": [
@@ -4257,7 +4853,9 @@
       "peak6"
     ],
     "1621": [
-      "amazon"
+      "amazon",
+      "google",
+      "meta"
     ],
     "1622": [
       "amazon",
@@ -4271,7 +4869,9 @@
     ],
     "1626": [
       "google",
-      "morgan-stanley"
+      "microsoft",
+      "morgan-stanley",
+      "thoughtspot"
     ],
     "1627": [
       "uber"
@@ -4285,8 +4885,9 @@
     "1631": [
       "amazon",
       "bloomberg",
-      "cohesity",
       "google",
+      "meta",
+      "microsoft",
       "nutanix",
       "snowflake",
       "visa",
@@ -4294,22 +4895,22 @@
     ],
     "1632": [
       "citadel",
-      "google"
+      "google",
+      "meta"
     ],
     "1636": [
-      "accenture",
       "adobe",
-      "agoda",
       "amazon",
       "bloomberg",
       "google",
-      "oracle",
+      "meta",
+      "microsoft",
       "zoho"
     ],
     "1637": [
       "amazon",
-      "general-motors",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1639": [
       "amazon",
@@ -4317,8 +4918,8 @@
       "dunzo",
       "google",
       "meesho",
+      "meta",
       "snap",
-      "snapchat",
       "snowflake",
       "uber"
     ],
@@ -4329,11 +4930,12 @@
       "amazon",
       "bloomberg",
       "de-shaw",
-      "dream11",
       "google",
       "media-net",
       "medianet",
+      "meta",
       "oyo",
+      "phonepe",
       "tiktok",
       "twilio",
       "uber",
@@ -4352,30 +4954,37 @@
       "amazon",
       "american-express",
       "consultadd",
-      "google",
-      "smartnews"
+      "general-motors",
+      "intuit",
+      "microsoft"
     ],
     "1648": [
       "amazon",
+      "goldman-sachs",
       "groupon",
+      "ibm",
       "jpmorgan",
       "mathworks",
       "visa"
     ],
     "1649": [
-      "akuna-capital",
-      "google"
+      "akuna-capital"
     ],
     "1652": [
+      "akamai",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "opentext"
     ],
     "1653": [
       "amazon",
       "bloomberg",
       "google",
-      "redbus",
+      "meta",
+      "microsoft",
       "urban-company"
     ],
     "1654": [
@@ -4387,35 +4996,40 @@
     ],
     "1656": [
       "bloomberg",
+      "meta",
       "yandex"
     ],
     "1657": [
       "amazon",
-      "apple",
       "bloomberg",
       "google",
+      "microsoft",
+      "phonepe",
       "postmates"
     ],
     "1658": [
       "amazon",
+      "bloomberg",
       "google",
+      "infosys",
       "morgan-stanley"
     ],
     "1659": [
       "salesforce"
     ],
     "1662": [
-      "amazon",
-      "google"
+      "meta"
     ],
     "1663": [
-      "lendingkart",
       "lendingkart-technologies"
     ],
     "1664": [
       "doordash",
       "dunzo",
       "flatiron-health",
+      "godaddy",
+      "meta",
+      "microsoft",
       "phonepe",
       "twilio"
     ],
@@ -4423,53 +5037,58 @@
       "akuna-capital",
       "amazon",
       "goldman-sachs",
-      "google"
+      "google",
+      "ibm",
+      "microsoft"
     ],
     "1668": [
-      "amazon",
       "asana",
       "bloomberg",
       "google",
-      "pure-storage",
-      "turing"
+      "pure-storage"
     ],
     "1669": [
       "amazon",
-      "arista-networks",
       "bloomberg",
       "google",
+      "microsoft",
       "nvidia",
       "oracle",
-      "paypal",
       "sambanova",
       "squarepoint-capital",
       "tiktok"
     ],
     "1670": [
       "amazon",
-      "citadel"
+      "google"
     ],
     "1671": [
       "amazon",
       "bloomberg",
       "google",
-      "paypal"
+      "microsoft"
     ],
     "1672": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1673": [
-      "google",
-      "uber"
+      "google"
     ],
     "1674": [
       "amazon",
+      "bloomberg",
       "curefit",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1675": [
+      "amazon",
+      "bloomberg",
       "samsung"
     ],
     "1678": [
@@ -4479,7 +5098,10 @@
       "amazon",
       "bloomberg",
       "de-shaw",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "tcs"
     ],
     "1680": [
       "amazon",
@@ -4493,14 +5115,17 @@
     ],
     "1685": [
       "amazon",
-      "google"
+      "google",
+      "ibm",
+      "meta"
     ],
     "1687": [
       "nutanix"
     ],
     "1688": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1689": [
       "amazon",
@@ -4515,46 +5140,56 @@
     "1691": [
       "amazon",
       "google",
+      "meta",
       "samsung"
     ],
     "1694": [
-      "activision"
+      "activision",
+      "meta"
     ],
     "1695": [
       "amazon",
       "at-t",
       "bloomberg",
       "cashfree",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1696": [
-      "amazon",
       "aqr-capital-management",
-      "aqr-capital-management-llc",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "visa"
     ],
     "1697": [
       "google",
+      "microsoft",
       "uber"
     ],
     "1700": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1701": [
-      "amazon",
-      "de-shaw",
-      "google",
       "instacart",
+      "meta",
       "salesforce"
     ],
     "1702": [
+      "google",
       "huawei"
     ],
     "1703": [
+      "amazon",
       "google",
+      "infosys",
+      "microsoft",
       "turing"
     ],
     "1704": [
@@ -4571,11 +5206,13 @@
     ],
     "1710": [
       "amazon",
-      "arista-networks",
       "bloomberg",
       "google",
       "ibm",
+      "infosys",
       "j-p-morgan",
+      "meta",
+      "microsoft",
       "salesforce"
     ],
     "1711": [
@@ -4595,18 +5232,25 @@
     ],
     "1716": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1717": [
       "amazon",
       "bloomberg",
       "google",
+      "juspay",
+      "meta",
+      "microsoft",
       "swiggy"
     ],
     "1718": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1719": [
       "uber"
@@ -4615,7 +5259,8 @@
       "amazon",
       "bloomberg",
       "google",
-      "oracle"
+      "meta",
+      "microsoft"
     ],
     "1722": [
       "bloomberg",
@@ -4626,8 +5271,8 @@
     "1723": [
       "amazon",
       "google",
-      "lyft",
-      "phonepe",
+      "meta",
+      "microsoft",
       "pinterest"
     ],
     "1725": [
@@ -4636,13 +5281,17 @@
     "1726": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1727": [
       "amazon",
       "bloomberg",
       "directi",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1728": [
       "google"
@@ -4650,7 +5299,11 @@
     "1732": [
       "amazon",
       "bloomberg",
+      "cognizant",
       "google",
+      "meta",
+      "microsoft",
+      "tcs",
       "zoho"
     ],
     "1733": [
@@ -4675,18 +5328,19 @@
       "google"
     ],
     "1742": [
-      "accenture",
       "appdynamics",
       "lucid"
     ],
     "1743": [
       "amazon",
+      "capital-one",
       "ebay",
-      "google",
+      "meta",
       "robinhood",
       "roblox",
       "sig",
-      "visa"
+      "visa",
+      "yandex"
     ],
     "1744": [
       "fleetx"
@@ -4697,22 +5351,29 @@
     "1748": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1749": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "1750": [
       "amazon",
-      "goldman-sachs"
+      "goldman-sachs",
+      "meta"
     ],
     "1751": [
       "amazon",
       "bloomberg",
       "general-electric",
       "google",
+      "groww",
+      "microsoft",
       "snowflake",
       "tcs"
     ],
@@ -4720,6 +5381,9 @@
       "amazon",
       "bloomberg",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
       "soundhound",
       "tcs",
       "visa"
@@ -4728,8 +5392,7 @@
       "google"
     ],
     "1754": [
-      "snap",
-      "snapchat"
+      "snap"
     ],
     "1755": [
       "google",
@@ -4739,11 +5402,13 @@
     "1758": [
       "amazon",
       "bloomberg",
+      "ibm",
+      "meta",
+      "microsoft",
       "tesla"
     ],
     "1759": [
       "google",
-      "virtu",
       "virtu-financial"
     ],
     "1760": [
@@ -4751,17 +5416,19 @@
       "bloomberg",
       "flipkart",
       "google",
-      "intuit"
+      "intuit",
+      "meta",
+      "microsoft"
     ],
     "1761": [
       "amazon",
-      "godaddy",
-      "meesho"
+      "godaddy"
     ],
     "1763": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1764": [
       "amazon"
@@ -4779,18 +5446,19 @@
       "bloomberg",
       "google",
       "ibm",
+      "infosys",
       "meta",
       "microsoft",
       "oracle",
       "uber",
-      "wells-fargo",
-      "zoho"
+      "wells-fargo"
     ],
     "1769": [
       "amazon",
       "bloomberg",
       "google",
-      "tiktok"
+      "meta",
+      "microsoft"
     ],
     "1770": [
       "google"
@@ -4799,18 +5467,20 @@
       "goldman-sachs"
     ],
     "1773": [
-      "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "1774": [
       "google"
     ],
     "1775": [
-      "american-express"
+      "american-express",
+      "infosys"
     ],
     "1776": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1779": [
       "amazon",
@@ -4826,7 +5496,8 @@
       "amazon",
       "bloomberg",
       "google",
-      "zoho"
+      "meta",
+      "microsoft"
     ],
     "1782": [
       "amazon"
@@ -4851,31 +5522,43 @@
     "1790": [
       "amazon",
       "doordash",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1791": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1792": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1793": [
+      "bloomberg",
       "google"
     ],
     "1796": [
       "google",
+      "meta",
+      "microsoft",
       "softwire"
     ],
     "1797": [
+      "adobe",
+      "amazon",
       "atlassian",
       "confluent",
       "deliveroo",
       "docusign",
-      "linkedin",
+      "ibm",
+      "microsoft",
       "ncr",
       "openai",
       "oracle",
@@ -4886,29 +5569,38 @@
       "infosys"
     ],
     "1799": [
+      "groww",
       "sprinklr"
     ],
     "1800": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "1801": [
-      "coinbase",
+      "amazon",
+      "citadel",
       "google",
       "jane-street",
-      "robinhood"
+      "robinhood",
+      "two-sigma"
     ],
     "1802": [
+      "disney",
       "google",
+      "ibm",
+      "microsoft",
       "tiktok"
     ],
     "1803": [
       "vimeo"
     ],
     "1806": [
-      "google"
+      "google",
+      "tcs"
     ],
     "1807": [
       "google",
@@ -4919,13 +5611,13 @@
       "jpmorgan"
     ],
     "1813": [
-      "amazon",
-      "bloomberg",
       "google",
       "tiktok"
     ],
     "1814": [
+      "capital-one",
       "google",
+      "meta",
       "roblox",
       "square",
       "uber"
@@ -4934,8 +5626,8 @@
       "google"
     ],
     "1816": [
-      "amazon",
-      "bloomberg"
+      "bloomberg",
+      "meta"
     ],
     "1817": [
       "amazon",
@@ -4943,31 +5635,41 @@
       "x"
     ],
     "1818": [
+      "google",
       "uber"
     ],
     "1819": [
-      "akuna-capital"
+      "akuna-capital",
+      "infosys",
+      "meta"
     ],
     "1822": [
-      "amazon"
+      "amazon",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1823": [
-      "accenture",
+      "adobe",
       "amazon",
       "bloomberg",
       "goldman-sachs",
       "google",
+      "meta",
+      "microsoft",
       "nutanix",
+      "opentext",
       "oracle",
-      "tcs",
-      "walmart-labs",
-      "zoho"
+      "tcs"
     ],
     "1824": [
-      "google",
+      "bloomberg",
+      "infosys",
+      "microsoft",
       "oracle",
       "pony-ai",
       "ponyai",
+      "publicis-sapient",
       "squarepoint-capital"
     ],
     "1825": [
@@ -4977,6 +5679,8 @@
       "amazon",
       "deutsche-bank",
       "google",
+      "infosys",
+      "microsoft",
       "tiktok"
     ],
     "1828": [
@@ -4985,6 +5689,7 @@
     ],
     "1829": [
       "bloomberg",
+      "tcs",
       "uber"
     ],
     "1830": [
@@ -4994,21 +5699,25 @@
       "amazon",
       "bloomberg",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1833": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "tcs"
     ],
     "1834": [
       "amazon",
       "doordash",
-      "goldman-sachs",
       "google",
       "ibm",
-      "microsoft"
+      "meta",
+      "microsoft",
+      "tiktok"
     ],
     "1835": [
       "mobisy"
@@ -5021,9 +5730,9 @@
       "bloomberg",
       "goldman-sachs",
       "google",
+      "infosys",
       "meta",
       "microsoft",
-      "phonepe",
       "pony-ai",
       "ponyai",
       "uber",
@@ -5031,7 +5740,9 @@
     ],
     "1839": [
       "google",
+      "microsoft",
       "paypal",
+      "rippling",
       "salesforce",
       "thomson-reuters"
     ],
@@ -5039,17 +5750,24 @@
       "amazon",
       "bloomberg",
       "dataminr",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1844": [
       "google"
     ],
     "1845": [
       "dropbox",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1846": [
-      "amazon"
+      "amazon",
+      "bloomberg",
+      "google",
+      "microsoft"
     ],
     "1847": [
       "amazon"
@@ -5061,7 +5779,8 @@
       "honeywell"
     ],
     "1850": [
-      "google"
+      "google",
+      "meta"
     ],
     "1851": [
       "amazon",
@@ -5073,25 +5792,30 @@
       "apple",
       "bloomberg",
       "google",
-      "paypal"
+      "meta",
+      "microsoft"
     ],
     "1855": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "1856": [
       "amazon",
       "google",
+      "infosys",
       "uber"
     ],
     "1857": [
       "amazon",
       "google",
       "juspay",
-      "linkedin"
+      "linkedin",
+      "meta"
     ],
     "1859": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1860": [
       "tiktok"
@@ -5099,8 +5823,9 @@
     "1861": [
       "amazon",
       "capital-one",
-      "commvault",
       "google",
+      "meta",
+      "microsoft",
       "roblox",
       "sig",
       "square",
@@ -5121,8 +5846,9 @@
     "1865": [
       "amazon",
       "bloomberg",
-      "databricks",
+      "capital-one",
       "google",
+      "meta",
       "quora"
     ],
     "1866": [
@@ -5130,33 +5856,42 @@
     ],
     "1870": [
       "apple",
-      "google"
+      "google",
+      "infosys"
     ],
     "1871": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1872": [
-      "infosys"
+      "google",
+      "infosys",
+      "microsoft"
     ],
     "1876": [
       "amazon",
       "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
       "quora",
       "visa"
     ],
     "1877": [
       "amazon",
+      "capgemini",
       "ebay",
-      "google"
+      "google",
+      "ibm",
+      "meta"
     ],
     "1878": [
       "amazon",
-      "capital-one",
       "google",
       "quora",
-      "uber"
+      "roblox"
     ],
     "1879": [
       "media-net",
@@ -5169,8 +5904,6 @@
       "amazon",
       "google",
       "linkedin",
-      "lyft",
-      "tiktok",
       "twitter",
       "x"
     ],
@@ -5179,16 +5912,21 @@
     ],
     "1886": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1888": [
       "amazon",
       "google",
-      "ibm"
+      "ibm",
+      "meta",
+      "microsoft"
     ],
     "1889": [
       "amazon",
-      "two-sigma"
+      "imc"
     ],
     "1893": [
       "amazon",
@@ -5213,7 +5951,7 @@
     "1898": [
       "alphonso",
       "amazon",
-      "snowflake"
+      "de-shaw"
     ],
     "1899": [
       "google"
@@ -5221,20 +5959,21 @@
     "1900": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "1903": [
-      "accenture",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1905": [
-      "doordash",
+      "amazon",
       "google",
       "twitter",
-      "x",
-      "zepto"
+      "x"
     ],
     "1906": [
       "google"
@@ -5242,7 +5981,7 @@
     "1909": [
       "amazon",
       "ebay",
-      "goldman-sachs"
+      "google"
     ],
     "1910": [
       "amazon",
@@ -5251,19 +5990,24 @@
       "geico",
       "goldman-sachs",
       "google",
+      "ibm",
+      "infosys",
+      "meta",
+      "microsoft",
       "tcs",
       "twitter",
       "x",
       "zoho"
     ],
     "1911": [
-      "bloomberg",
       "google",
+      "meta",
       "quince"
     ],
     "1912": [
       "amazon",
-      "flipkart"
+      "flipkart",
+      "okta"
     ],
     "1915": [
       "google",
@@ -5275,16 +6019,23 @@
     "1920": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1921": [
       "agoda",
-      "google"
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "1922": [
       "amazon",
       "bloomberg",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
       "visa"
     ],
     "1923": [
@@ -5293,56 +6044,73 @@
     "1925": [
       "bloomberg",
       "google",
+      "meta",
       "qualtrics",
       "turing"
     ],
     "1926": [
       "amazon",
       "bloomberg",
-      "ebay",
       "google",
+      "meta",
+      "microsoft",
       "paypal",
       "uber",
       "walmart-labs"
     ],
     "1927": [
-      "de-shaw"
+      "amazon",
+      "bloomberg",
+      "de-shaw",
+      "google"
     ],
     "1928": [
       "airbnb",
       "amazon",
       "databricks",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "phonepe"
     ],
     "1929": [
       "amazon",
       "bloomberg",
       "ge-healthcare",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "1930": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft",
+      "visa"
     ],
     "1931": [
       "amazon",
       "bloomberg",
       "google",
+      "intuit",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "1932": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1935": [
       "amazon",
       "google",
+      "microsoft",
       "quora"
     ],
     "1937": [
-      "amazon",
-      "bloomberg",
       "google"
     ],
     "1938": [
@@ -5352,41 +6120,38 @@
     "1941": [
       "amazon",
       "bloomberg",
-      "bolt",
-      "google"
+      "bolt"
     ],
     "1942": [
       "amazon",
-      "bloomberg",
-      "google",
+      "microsoft",
       "otterai",
       "spinny"
     ],
     "1943": [
-      "amazon",
       "google",
       "spinny"
     ],
     "1944": [
       "amazon",
-      "bloomberg",
       "citigroup",
-      "doordash",
       "expedia",
       "google",
       "linkedin",
+      "meesho",
+      "meta",
+      "microsoft",
       "nvidia",
       "oracle",
       "rippling",
       "salesforce",
       "servicenow",
-      "tiktok",
       "waymo"
     ],
     "1945": [
       "amazon",
-      "bloomberg",
-      "google"
+      "meta",
+      "microsoft"
     ],
     "1946": [
       "infosys"
@@ -5397,16 +6162,17 @@
       "booking-com",
       "bookingcom",
       "google",
+      "microsoft",
       "nvidia"
     ],
     "1952": [
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1953": [
       "amazon",
-      "natwest",
-      "wells-fargo"
+      "natwest"
     ],
     "1954": [
       "amazon"
@@ -5418,6 +6184,7 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "wayfair"
     ],
     "1958": [
@@ -5433,26 +6200,31 @@
     "1962": [
       "amazon",
       "expedia",
+      "google",
       "nvidia",
       "salesforce"
     ],
     "1963": [
-      "adobe",
       "amazon",
-      "bloomberg",
       "expedia",
       "google",
+      "ibm",
+      "infosys",
+      "meta",
+      "microsoft",
       "microstrategy",
-      "paypal",
       "servicenow",
-      "visa",
-      "zoho"
+      "visa"
     ],
     "1964": [
-      "google",
       "morgan-stanley"
     ],
     "1967": [
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "1968": [
@@ -5465,23 +6237,28 @@
     "1970": [
       "amazon",
       "atlassian",
-      "google"
+      "google",
+      "meta"
     ],
     "1974": [
+      "ibm",
       "jpmorgan",
-      "linkedin",
       "thomson-reuters"
     ],
     "1975": [
       "amazon",
       "bloomberg",
       "google",
-      "honeywell"
+      "honeywell",
+      "meta",
+      "microsoft"
     ],
     "1976": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1977": [
       "walmart-labs"
@@ -5490,12 +6267,14 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "tiaa"
     ],
     "1980": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "1981": [
       "amazon",
@@ -5506,11 +6285,14 @@
     ],
     "1984": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tinkoff"
     ],
     "1985": [
-      "google"
+      "meta"
     ],
     "1986": [
       "amazon",
@@ -5536,17 +6318,17 @@
       "juspay"
     ],
     "1994": [
-      "lowe",
       "lowe-s",
       "media-net",
       "medianet"
     ],
     "1995": [
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "1996": [
-      "google",
-      "pinterest"
+      "google"
     ],
     "1997": [
       "bytedance"
@@ -5558,10 +6340,12 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "optum"
     ],
     "2001": [
       "amazon",
+      "bloomberg",
       "google"
     ],
     "2002": [
@@ -5571,17 +6355,17 @@
     "2006": [
       "amazon",
       "google",
-      "tcs"
+      "microsoft"
     ],
     "2007": [
       "amazon",
-      "bloomberg",
       "goldman-sachs",
       "google",
-      "verily"
+      "meta"
     ],
     "2008": [
       "coindcx",
+      "meta",
       "myntra",
       "oracle",
       "salesforce",
@@ -5590,74 +6374,86 @@
       "wells-fargo"
     ],
     "2009": [
+      "amazon",
       "bloomberg",
       "google",
+      "juspay",
+      "microsoft",
+      "tcs",
       "uber"
     ],
     "2011": [
       "accenture",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2012": [
       "amazon"
     ],
     "2013": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
       "pure-storage"
     ],
     "2014": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2016": [
       "amazon",
       "bloomberg",
       "cisco",
       "google",
-      "mathworks"
+      "meta",
+      "microsoft"
     ],
     "2017": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2018": [
       "google"
     ],
     "2019": [
-      "flipkart"
+      "flipkart",
+      "meta"
     ],
     "2022": [
-      "amazon",
-      "bloomberg",
       "google"
     ],
     "2023": [
-      "apple"
+      "apple",
+      "capital-one"
     ],
     "2024": [
       "amazon",
       "arcesium",
-      "google"
-    ],
-    "2025": [
-      "google",
-      "salesforce"
-    ],
-    "2027": [
       "bloomberg",
       "google",
+      "meta"
+    ],
+    "2025": [
+      "google"
+    ],
+    "2027": [
       "jeavio"
     ],
     "2028": [
       "amazon",
-      "bloomberg",
-      "google"
+      "meta",
+      "microsoft"
     ],
     "2029": [
+      "amazon",
+      "meta",
+      "microsoft",
       "samsung"
     ],
     "2030": [
@@ -5671,13 +6467,15 @@
     "2033": [
       "amazon",
       "epam-systems",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2034": [
       "amazon",
       "atlassian",
       "bloomberg",
       "google",
+      "meta",
       "mongodb"
     ],
     "2035": [
@@ -5685,14 +6483,15 @@
       "arcesium",
       "bloomberg",
       "google",
-      "millennium",
-      "phonepe",
+      "meta",
+      "microsoft",
       "salesforce",
-      "samsung",
-      "texas-instruments"
+      "samsung"
     ],
     "2037": [
-      "amazon"
+      "amazon",
+      "google",
+      "meta"
     ],
     "2038": [
       "j-p-morgan",
@@ -5709,7 +6508,8 @@
       "amazon",
       "bloomberg",
       "google",
-      "linkedin"
+      "linkedin",
+      "microsoft"
     ],
     "2043": [
       "airbnb",
@@ -5721,36 +6521,40 @@
       "dropbox",
       "goldman-sachs",
       "google",
+      "hubspot",
+      "instacart",
+      "meta",
       "okta",
       "oracle",
       "phonepe",
       "ramp-2",
       "revolut",
-      "stripe",
-      "the-trade-desk",
-      "uber"
+      "stripe"
     ],
     "2044": [
       "amazon",
       "bloomberg",
       "bny-mellon",
-      "citadel",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2045": [
+      "amazon",
       "google"
     ],
     "2047": [
       "cisco",
+      "meta",
       "oracle"
     ],
     "2048": [
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "sprinklr"
     ],
     "2049": [
-      "amazon",
       "doordash",
       "visa"
     ],
@@ -5758,7 +6562,9 @@
       "acko",
       "amazon",
       "citadel",
+      "goldman-sachs",
       "google",
+      "microsoft",
       "snowflake",
       "stripe",
       "tiktok",
@@ -5773,12 +6579,13 @@
       "google",
       "grammarly",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "razorpay"
     ],
     "2055": [
       "adobe",
       "amazon",
-      "google",
       "oracle"
     ],
     "2056": [
@@ -5793,41 +6600,44 @@
       "amazon",
       "bloomberg",
       "google",
-      "info-edge"
+      "info-edge",
+      "meta",
+      "microsoft"
     ],
     "2059": [
       "google"
     ],
     "2060": [
-      "bitgo"
+      "bitgo",
+      "meta"
     ],
     "2062": [
       "amazon",
-      "bloomberg",
       "commvault",
+      "de-shaw",
       "expedia",
       "google",
+      "microsoft",
       "noon",
       "oracle",
-      "paypal",
       "salesforce",
       "snowflake",
       "wells-fargo"
     ],
     "2063": [
-      "servicenow"
+      "microsoft"
     ],
     "2064": [
       "amazon",
-      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "siemens"
     ],
     "2065": [
       "apple",
       "doordash",
-      "google",
-      "salesforce",
+      "nutanix",
       "sap"
     ],
     "2068": [
@@ -5847,9 +6657,8 @@
     "2071": [
       "amazon",
       "bloomberg",
-      "coupang",
       "google",
-      "ibm",
+      "meta",
       "walmart-labs"
     ],
     "2073": [
@@ -5858,15 +6667,16 @@
       "google",
       "innovaccer",
       "komprise",
+      "meta",
+      "microsoft",
       "twitter",
-      "uber",
       "x"
     ],
     "2074": [
-      "amazon",
       "bloomberg",
       "google",
       "josh-technology",
+      "meta",
       "nutanix",
       "zopsmart"
     ],
@@ -5883,21 +6693,23 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "visa"
     ],
     "2079": [
-      "amadeus",
-      "google",
-      "kla-tencor"
+      "google"
     ],
     "2080": [
-      "quora",
-      "tiktok"
+      "amazon",
+      "microsoft",
+      "quora"
     ],
     "2081": [
       "bloomberg",
       "cisco",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2085": [
       "jane-street"
@@ -5910,39 +6722,46 @@
     "2087": [
       "goldman-sachs",
       "hp",
-      "oracle"
+      "juspay",
+      "microsoft"
     ],
     "2088": [
       "google"
     ],
     "2089": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2090": [
       "bloomberg",
       "duolingo",
-      "google"
+      "google",
+      "meta"
     ],
     "2092": [
-      "amazon",
       "google",
       "uber"
     ],
     "2094": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2095": [
       "amazon",
       "bloomberg",
       "goldman-sachs",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "2096": [
       "amazon",
+      "bloomberg",
       "databricks",
       "google",
       "snowflake",
@@ -5951,14 +6770,14 @@
     "2097": [
       "amazon",
       "goldman-sachs",
-      "google",
-      "snapchat"
+      "google"
     ],
     "2099": [
       "accenture",
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "tcs"
     ],
     "2100": [
@@ -5970,6 +6789,9 @@
       "amazon",
       "chime",
       "google",
+      "lyft",
+      "microsoft",
+      "phonepe",
       "uber"
     ],
     "2102": [
@@ -5980,12 +6802,13 @@
     ],
     "2104": [
       "amazon",
-      "apple",
       "bloomberg",
       "chubb",
       "de-shaw",
       "google",
-      "j-p-morgan"
+      "j-p-morgan",
+      "meta",
+      "microsoft"
     ],
     "2105": [
       "google"
@@ -5993,16 +6816,20 @@
     "2106": [
       "amazon",
       "google",
+      "kla",
       "mishipay"
     ],
     "2109": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2110": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2111": [
       "amazon"
@@ -6010,24 +6837,24 @@
     "2114": [
       "amazon",
       "google",
+      "microsoft",
       "zoho"
     ],
     "2115": [
       "amazon",
-      "bloomberg",
-      "docusign",
       "google",
-      "phonepe",
+      "stackadapt",
       "tesla",
       "tiktok",
       "uber",
-      "verily",
       "zeta"
     ],
     "2116": [
       "amazon",
       "bloomberg",
       "google",
+      "ibm",
+      "meta",
       "moloco",
       "servicenow"
     ],
@@ -6037,7 +6864,8 @@
     "2119": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2121": [
       "tusimple",
@@ -6047,51 +6875,54 @@
       "google"
     ],
     "2124": [
-      "bloomberg"
+      "bloomberg",
+      "microsoft"
     ],
     "2125": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "2126": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "2127": [
       "amazon",
+      "barclays",
       "google",
-      "nutanix",
-      "oracle"
+      "microsoft",
+      "morgan-stanley",
+      "nutanix"
     ],
     "2130": [
       "amazon",
       "bloomberg",
       "google",
-      "josh-technology"
+      "josh-technology",
+      "meta"
     ],
     "2131": [
       "amazon",
       "bloomberg",
       "databricks",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2132": [
       "rubrik"
     ],
     "2133": [
-      "indeed",
       "instacart",
       "karat",
       "zoho"
     ],
     "2134": [
-      "adobe",
       "amazon",
       "arcesium",
-      "bloomberg",
-      "bytedance",
       "google",
       "ibm",
-      "josh-technology",
-      "tiktok"
+      "microsoft"
     ],
     "2135": [
       "google"
@@ -6110,25 +6941,31 @@
     ],
     "2140": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2141": [
       "amazon",
       "bloomberg",
+      "capital-one",
       "deutsche-bank",
-      "google"
+      "google",
+      "meta",
+      "uber"
     ],
     "2144": [
       "amazon",
       "bloomberg",
       "garmin",
+      "meta",
       "nokia"
     ],
     "2145": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "tiktok",
       "zomato"
     ],
@@ -6138,29 +6975,33 @@
     ],
     "2147": [
       "bloomberg",
+      "microsoft",
       "zomato"
     ],
     "2148": [
+      "amazon",
       "google"
     ],
     "2149": [
       "amazon",
       "bloomberg",
       "google",
-      "infosys"
+      "meta",
+      "microsoft"
     ],
     "2150": [
       "apple",
       "google"
     ],
     "2151": [
-      "oracle",
+      "microsoft",
       "tusimple"
     ],
     "2154": [
       "bloomberg",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta"
     ],
     "2155": [
       "google"
@@ -6169,7 +7010,6 @@
       "google"
     ],
     "2157": [
-      "lowe",
       "lowe-s"
     ],
     "2160": [
@@ -6178,7 +7018,9 @@
     "2161": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2162": [
       "ge-digital",
@@ -6188,14 +7030,19 @@
       "amazon",
       "bloomberg",
       "google",
+      "infosys",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "2164": [
       "google",
+      "microsoft",
       "zoho"
     ],
     "2165": [
-      "cognizant"
+      "cognizant",
+      "microsoft"
     ],
     "2167": [
       "google"
@@ -6219,9 +7066,12 @@
     "2176": [
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "zeta-suite"
     ],
     "2177": [
+      "amazon",
       "fpt"
     ],
     "2178": [
@@ -6238,22 +7088,26 @@
     "2181": [
       "amazon",
       "google",
-      "josh-technology",
+      "microsoft",
       "oracle"
     ],
     "2182": [
       "arista-networks",
       "fortinet",
       "google",
-      "jpmorgan"
+      "jpmorgan",
+      "microsoft"
     ],
     "2183": [
+      "amazon",
       "paypal",
       "qualcomm"
     ],
     "2185": [
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2186": [
       "wealthfront"
@@ -6262,6 +7116,7 @@
       "amazon",
       "google",
       "meesho",
+      "meta",
       "uber"
     ],
     "2188": [
@@ -6271,23 +7126,23 @@
       "google"
     ],
     "2191": [
-      "amazon",
-      "bloomberg",
       "goldman-sachs"
     ],
     "2192": [
       "amazon",
       "google",
+      "meta",
       "oracle"
     ],
     "2193": [
       "amazon",
       "goldman-sachs",
+      "ibm",
+      "microsoft",
       "rubrik"
     ],
     "2195": [
-      "amazon",
-      "google"
+      "amazon"
     ],
     "2196": [
       "amazon",
@@ -6295,35 +7150,42 @@
       "clari",
       "google",
       "linkedin",
+      "meta",
       "uber"
     ],
     "2197": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "uber"
     ],
     "2200": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2202": [
+      "amazon",
       "american-express"
     ],
     "2203": [
+      "amazon",
       "google"
     ],
     "2206": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2207": [
       "amazon"
     ],
     "2208": [
-      "oracle"
+      "microsoft",
+      "nutanix"
     ],
     "2209": [
       "google"
@@ -6331,7 +7193,9 @@
     "2210": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2211": [
       "amazon",
@@ -6342,14 +7206,19 @@
       "kakao"
     ],
     "2213": [
+      "amazon",
+      "bloomberg",
+      "google",
+      "microsoft",
       "pickrr"
     ],
     "2215": [
       "accenture",
-      "adobe",
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "yandex"
     ],
     "2217": [
@@ -6360,22 +7229,23 @@
     ],
     "2220": [
       "amazon",
-      "bloomberg",
-      "google",
+      "meta",
+      "microsoft",
       "persistent-systems"
     ],
     "2221": [
       "amazon",
       "de-shaw",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2222": [
       "amazon",
-      "de-shaw",
-      "dream11"
+      "de-shaw"
     ],
     "2223": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "2224": [
       "google"
@@ -6388,26 +7258,29 @@
       "amazon",
       "bloomberg",
       "google",
-      "oracle"
+      "meta",
+      "microsoft",
+      "oracle",
+      "uber"
     ],
     "2227": [
-      "amazon",
-      "duolingo",
-      "google"
+      "duolingo"
     ],
     "2231": [
-      "bloomberg",
       "google",
       "ibm",
       "salesforce",
       "zscaler"
     ],
     "2232": [
-      "pinterest"
+      "capital-one",
+      "coinbase",
+      "ebay"
     ],
     "2233": [
       "google",
-      "infosys"
+      "infosys",
+      "meta"
     ],
     "2234": [
       "intuit"
@@ -6416,12 +7289,16 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "thoughtworks",
       "tiger-analytics"
     ],
     "2240": [
       "reddit"
     ],
     "2241": [
+      "amazon",
+      "barclays",
       "google",
       "yandex"
     ],
@@ -6429,6 +7306,7 @@
       "google"
     ],
     "2243": [
+      "capital-one",
       "uber"
     ],
     "2244": [
@@ -6439,22 +7317,26 @@
       "amazon",
       "hrt",
       "hudson-river-trading",
+      "microsoft",
       "target",
       "uber"
     ],
     "2248": [
+      "meta",
       "uber"
     ],
     "2249": [
       "rubrik"
     ],
     "2250": [
-      "amazon"
+      "amazon",
+      "google",
+      "meta"
     ],
     "2251": [
-      "capital-one",
-      "databricks",
+      "cohesity",
       "google",
+      "infosys",
       "phonepe",
       "roblox",
       "uber"
@@ -6463,25 +7345,31 @@
       "google"
     ],
     "2256": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "2257": [
       "amazon",
       "bloomberg",
       "google",
+      "hudson-river-trading",
+      "meta",
+      "microsoft",
       "poshmark"
     ],
     "2258": [
       "amazon",
       "google",
       "snap",
-      "snapchat",
       "uber"
     ],
     "2259": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "2260": [
       "google"
@@ -6498,6 +7386,7 @@
     "2264": [
       "bloomberg",
       "google",
+      "meta",
       "opentext",
       "paypay"
     ],
@@ -6505,13 +7394,17 @@
       "amazon",
       "google",
       "indmoney",
+      "infosys",
+      "meta",
       "snowflake"
     ],
     "2266": [
       "amazon",
-      "goldman-sachs"
+      "goldman-sachs",
+      "microsoft"
     ],
     "2267": [
+      "amazon",
       "google"
     ],
     "2269": [
@@ -6521,12 +7414,14 @@
     ],
     "2270": [
       "amazon",
-      "bloomberg",
       "google",
       "jpmorgan",
+      "meta",
+      "microsoft",
       "nvidia"
     ],
     "2271": [
+      "amazon",
       "google",
       "lti"
     ],
@@ -6537,8 +7432,10 @@
       "amazon",
       "bloomberg",
       "google",
+      "ibm",
       "j-p-morgan",
       "jpmorgan",
+      "microsoft",
       "nextjump"
     ],
     "2274": [
@@ -6548,7 +7445,7 @@
       "adobe",
       "amazon",
       "google",
-      "jump-trading"
+      "hudson-river-trading"
     ],
     "2276": [
       "databricks",
@@ -6560,7 +7457,8 @@
       "american-express"
     ],
     "2279": [
-      "amazon"
+      "amazon",
+      "infosys"
     ],
     "2280": [
       "google"
@@ -6571,8 +7469,7 @@
     "2283": [
       "google",
       "j-p-morgan",
-      "jpmorgan",
-      "pornhub"
+      "jpmorgan"
     ],
     "2284": [
       "google"
@@ -6592,6 +7489,7 @@
     ],
     "2290": [
       "amazon",
+      "bloomberg",
       "google"
     ],
     "2294": [
@@ -6603,13 +7501,15 @@
     ],
     "2296": [
       "amazon",
+      "docusign",
       "dropbox",
       "google",
       "jane-street",
       "liberty-mutual",
+      "meta",
+      "microsoft",
       "rippling",
-      "shopify",
-      "snapchat",
+      "squarepoint-capital",
       "uber"
     ],
     "2300": [
@@ -6617,6 +7517,8 @@
       "bloomberg",
       "goldman-sachs",
       "google",
+      "meta",
+      "microsoft",
       "paypay"
     ],
     "2301": [
@@ -6625,11 +7527,14 @@
     "2302": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "pinterest"
     ],
     "2303": [
       "bloomberg",
       "interactive-brokers",
+      "meta",
       "oracle",
       "snowflake",
       "stripe"
@@ -6651,10 +7556,9 @@
     ],
     "2316": [
       "amazon",
-      "commvault",
       "google",
-      "snap",
-      "snapchat"
+      "microsoft",
+      "snap"
     ],
     "2317": [
       "amazon",
@@ -6670,30 +7574,36 @@
     "2320": [
       "amazon",
       "google",
+      "microsoft",
       "nagarro"
     ],
     "2322": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2325": [
       "amazon",
       "coinbase",
-      "google"
+      "google",
+      "meta"
     ],
     "2326": [
       "docusign",
-      "google"
+      "meta"
     ],
     "2327": [
       "amazon",
       "arcesium",
       "bloomberg",
       "google",
+      "microsoft",
       "ncr"
     ],
     "2328": [
-      "adobe"
+      "adobe",
+      "microsoft"
     ],
     "2331": [
       "google"
@@ -6703,13 +7613,15 @@
     ],
     "2333": [
       "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "2334": [
-      "amazon",
       "google",
-      "instabase",
-      "tiktok"
+      "instabase"
     ],
     "2335": [
       "google"
@@ -6717,12 +7629,15 @@
     "2336": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2337": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2338": [
       "amazon",
@@ -6736,10 +7651,14 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "nvidia"
     ],
     "2343": [
-      "de-shaw"
+      "de-shaw",
+      "epam-systems",
+      "google"
     ],
     "2344": [
       "amazon",
@@ -6752,12 +7671,15 @@
     ],
     "2348": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2349": [
       "google"
     ],
     "2350": [
+      "bloomberg",
       "google"
     ],
     "2351": [
@@ -6765,21 +7687,23 @@
       "google"
     ],
     "2352": [
-      "amazon",
-      "bloomberg",
       "de-shaw",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2353": [
       "amazon",
       "atlassian",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2354": [
       "epifi"
     ],
     "2357": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "2359": [
       "amazon",
@@ -6789,9 +7713,12 @@
     ],
     "2360": [
       "amazon",
+      "anduril",
       "google",
       "juspay",
-      "nvidia"
+      "microsoft",
+      "nvidia",
+      "phonepe"
     ],
     "2363": [
       "google"
@@ -6799,20 +7726,22 @@
     "2364": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2365": [
       "amazon",
       "duolingo",
       "google",
+      "meta",
       "nvidia",
       "rubrik"
     ],
     "2366": [
+      "amazon",
       "expedia",
       "google",
       "moveworks",
-      "paypal",
       "salesforce",
       "zscaler"
     ],
@@ -6823,16 +7752,15 @@
       "google",
       "makemytrip"
     ],
-    "2369": [
-      "coinbase",
-      "google"
-    ],
     "2370": [
-      "makemytrip"
+      "infosys",
+      "makemytrip",
+      "microsoft"
     ],
     "2373": [
       "bloomberg",
       "google",
+      "meta",
       "openai"
     ],
     "2374": [
@@ -6847,23 +7775,26 @@
       "amazon",
       "dailyhunt",
       "google",
-      "hp"
+      "hp",
+      "meta"
     ],
     "2380": [
       "amazon",
       "paypal",
       "salesforce",
-      "servicenow",
       "wayfair"
     ],
     "2381": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "veritas",
       "zeta"
     ],
     "2382": [
       "infosys",
+      "media-net",
       "medianet"
     ],
     "2383": [
@@ -6871,45 +7802,50 @@
     ],
     "2384": [
       "amazon",
-      "geico"
+      "geico",
+      "microsoft",
+      "publicis-sapient"
     ],
     "2385": [
       "adobe",
       "amazon",
       "blinkit",
       "bloomberg",
+      "bytedance",
       "flipkart",
       "goldman-sachs",
       "google",
+      "microsoft",
       "phonepe",
+      "salesforce",
       "servicenow",
-      "sharechat",
-      "snapchat",
-      "uber"
+      "sharechat"
     ],
     "2386": [
       "amazon",
       "google",
-      "hubspot"
+      "hubspot",
+      "microsoft"
     ],
     "2389": [
       "amazon",
       "google",
+      "meta",
       "uber"
     ],
     "2390": [
       "amazon",
       "google",
-      "ibm"
+      "microsoft"
     ],
     "2391": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "2392": [
       "google"
     ],
     "2395": [
-      "bloomberg",
       "google",
       "morgan-stanley"
     ],
@@ -6921,20 +7857,26 @@
       "apple"
     ],
     "2398": [
-      "amazon",
-      "inmobi"
+      "amazon"
     ],
     "2401": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "paytm"
     ],
     "2402": [
       "amazon",
+      "apple",
+      "atlassian",
       "bloomberg",
-      "goldman-sachs",
       "google",
+      "ibm",
+      "meta",
+      "microsoft",
+      "nutanix",
       "oracle",
       "pinterest",
       "tiktok",
@@ -6947,27 +7889,31 @@
     ],
     "2405": [
       "amazon",
-      "google"
+      "google",
+      "ibm",
+      "microsoft"
     ],
     "2406": [
       "adobe",
-      "amazon",
-      "bloomberg",
       "google",
-      "ibm",
       "walmart-labs"
     ],
     "2407": [
+      "amazon",
       "google"
     ],
     "2410": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "2411": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2412": [
       "amazon"
@@ -6975,10 +7921,12 @@
     "2413": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2414": [
       "amazon",
+      "ibm",
       "tiktok"
     ],
     "2415": [
@@ -6988,8 +7936,6 @@
       "jpmorgan"
     ],
     "2416": [
-      "amazon",
-      "bloomberg",
       "boeing",
       "google"
     ],
@@ -6997,13 +7943,16 @@
       "amazon",
       "bloomberg",
       "google",
-      "infosys"
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "2419": [
       "amazon",
       "bloomberg",
       "fourkites",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2420": [
       "goldman-sachs"
@@ -7016,8 +7965,7 @@
     "2423": [
       "bloomberg",
       "google",
-      "tcs",
-      "walmart-labs"
+      "tcs"
     ],
     "2424": [
       "google"
@@ -7028,11 +7976,12 @@
     ],
     "2426": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2427": [
-      "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2428": [
       "nutanix"
@@ -7040,8 +7989,9 @@
     "2429": [
       "adobe",
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "ibm",
+      "microsoft"
     ],
     "2430": [
       "de-shaw"
@@ -7051,23 +8001,28 @@
       "morgan-stanley"
     ],
     "2433": [
-      "google",
-      "ibm",
+      "microsoft",
       "morgan-stanley",
       "nvidia"
     ],
     "2434": [
       "amazon",
+      "bloomberg",
       "de-shaw",
+      "expedia",
+      "meta",
+      "microsoft",
       "nagarro",
+      "rippling",
       "salesforce",
-      "tower-research",
-      "tower-research-capital"
+      "tower-research-capital",
+      "visa"
     ],
     "2435": [
       "amazon",
       "apple",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2437": [
       "google"
@@ -7077,11 +8032,12 @@
       "bloomberg",
       "goldman-sachs",
       "google",
-      "ibm",
+      "microsoft",
       "trilogy"
     ],
     "2439": [
       "amazon",
+      "microsoft",
       "oracle",
       "paytm",
       "visa"
@@ -7092,21 +8048,28 @@
     "2441": [
       "amazon",
       "bloomberg",
-      "google"
+      "coupang",
+      "google",
+      "microsoft"
     ],
     "2442": [
+      "amazon",
       "google"
     ],
     "2443": [
       "amazon"
     ],
     "2444": [
+      "adobe",
       "amazon",
       "chubb",
       "google",
       "mathworks",
       "meesho",
+      "meta",
+      "microsoft",
       "morgan-stanley",
+      "phonepe",
       "uber"
     ],
     "2446": [
@@ -7115,11 +8078,13 @@
     ],
     "2448": [
       "amazon",
+      "bloomberg",
       "cisco",
       "google",
       "hashedin",
       "j-p-morgan",
       "jpmorgan",
+      "microsoft",
       "oracle"
     ],
     "2449": [
@@ -7127,7 +8092,7 @@
       "walmart-labs"
     ],
     "2451": [
-      "ibm",
+      "amazon",
       "salesforce",
       "visa",
       "wise"
@@ -7135,72 +8100,81 @@
     "2452": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2453": [
       "intuit"
     ],
     "2455": [
-      "ibm"
+      "google",
+      "ibm",
+      "meta"
     ],
     "2456": [
+      "bloomberg",
       "tiktok"
     ],
     "2457": [
       "amazon",
-      "infosys"
+      "infosys",
+      "meta"
     ],
     "2458": [
       "google",
+      "meta",
       "snowflake"
     ],
     "2460": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2461": [
       "amazon",
       "bloomberg",
       "google",
-      "ibm",
-      "nvidia",
+      "meta",
       "tcs",
       "walmart-labs"
     ],
     "2462": [
       "bloomberg",
-      "gsa-capital",
-      "mathworks"
+      "mathworks",
+      "microsoft"
     ],
     "2463": [
       "amazon",
       "bloomberg",
       "google",
-      "infosys"
+      "infosys",
+      "microsoft"
     ],
     "2465": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "2466": [
       "amazon",
-      "citadel",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "oracle",
       "squarepoint-capital",
       "visa"
     ],
     "2467": [
       "amazon",
-      "google",
       "intuit",
+      "meta",
       "snowflake",
       "uber"
     ],
     "2468": [
       "amazon",
-      "capital-one",
-      "databricks",
       "faire",
       "tiktok",
       "uber"
@@ -7220,9 +8194,12 @@
       "guidewire"
     ],
     "2472": [
+      "google",
       "linkedin",
+      "meta",
+      "microsoft",
       "oracle",
-      "salesforce",
+      "phonepe",
       "sofi"
     ],
     "2475": [
@@ -7233,7 +8210,8 @@
     ],
     "2477": [
       "amazon",
-      "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "2478": [
@@ -7241,8 +8219,8 @@
     ],
     "2481": [
       "amazon",
-      "bloomberg",
       "google",
+      "microsoft",
       "tcs"
     ],
     "2482": [
@@ -7252,6 +8230,8 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "stripe"
     ],
     "2484": [
@@ -7261,13 +8241,16 @@
       "dialpad",
       "goldman-sachs",
       "google",
-      "salesforce",
+      "microsoft",
+      "millennium",
+      "phonepe",
       "uber",
       "visa"
     ],
     "2485": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2486": [
       "amazon",
@@ -7275,36 +8258,34 @@
     ],
     "2487": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2488": [
       "amazon",
-      "confluent",
       "google",
       "salesforce"
     ],
-    "2490": [
-      "bloomberg"
-    ],
     "2491": [
       "amazon",
-      "bloomberg",
       "expedia",
-      "ibm",
       "jpmorgan",
-      "paypal",
       "visa"
     ],
     "2492": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "unbxd"
     ],
     "2493": [
       "accenture",
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "2496": [
@@ -7317,9 +8298,11 @@
     ],
     "2498": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2499": [
+      "amazon",
       "razorpay"
     ],
     "2500": [
@@ -7328,15 +8311,20 @@
     ],
     "2501": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2502": [
       "amazon",
       "apple",
       "bytedance",
+      "capital-one",
+      "google",
+      "hudson-river-trading",
+      "meta",
+      "microsoft",
       "nvidia",
       "openai",
-      "qualcomm",
       "roblox",
       "rubrik",
       "sig",
@@ -7352,13 +8340,12 @@
       "google",
       "j-p-morgan",
       "jpmorgan",
+      "meta",
       "uber"
     ],
     "2506": [
       "adobe",
-      "ibm",
-      "oracle",
-      "tiktok"
+      "oracle"
     ],
     "2508": [
       "hrt",
@@ -7375,11 +8362,14 @@
       "amazon"
     ],
     "2514": [
+      "amazon",
       "mathworks"
     ],
     "2515": [
       "amazon",
       "bloomberg",
+      "ibm",
+      "microsoft",
       "salesforce"
     ],
     "2516": [
@@ -7390,24 +8380,26 @@
     "2517": [
       "amazon",
       "bloomberg",
+      "microsoft",
       "phonepe"
     ],
     "2518": [
-      "darwinbox",
       "sprinklr"
     ],
     "2520": [
       "amazon",
       "google",
+      "meta",
       "tcs"
     ],
     "2521": [
-      "google"
+      "meta"
     ],
     "2523": [
       "amazon",
       "bloomberg",
-      "google",
+      "meta",
+      "microsoft",
       "tiktok"
     ],
     "2525": [
@@ -7421,18 +8413,21 @@
     ],
     "2528": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "teradata"
     ],
     "2529": [
-      "google",
-      "sharechat"
-    ],
-    "2530": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
+      "sharechat"
+    ],
+    "2530": [
+      "hpe",
       "mckinsey",
-      "tiktok",
       "visa"
     ],
     "2531": [
@@ -7449,14 +8444,17 @@
     ],
     "2536": [
       "adobe",
-      "google"
+      "google",
+      "meta"
     ],
     "2537": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "roblox",
       "tiktok",
-      "uber"
+      "visa"
     ],
     "2538": [
       "directi",
@@ -7465,7 +8463,8 @@
     ],
     "2540": [
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2541": [
       "walmart-labs"
@@ -7474,18 +8473,20 @@
       "amazon",
       "bloomberg",
       "de-shaw",
-      "google"
+      "devrev",
+      "google",
+      "microsoft"
     ],
     "2543": [
       "phonepe"
     ],
     "2544": [
       "amazon",
+      "capital-one",
       "ebay",
       "visa"
     ],
     "2545": [
-      "amazon",
       "ibm",
       "lime"
     ],
@@ -7500,24 +8501,31 @@
     ],
     "2550": [
       "amazon",
-      "goldman-sachs"
+      "goldman-sachs",
+      "microsoft"
     ],
     "2551": [
       "amazon",
       "bloomberg",
       "de-shaw",
       "google",
+      "ibm",
+      "meta",
+      "microsoft",
+      "salesforce",
       "tiktok",
       "uber"
     ],
     "2552": [
-      "deutsche-bank",
       "sap"
     ],
     "2553": [
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2554": [
+      "bloomberg",
       "paypal"
     ],
     "2555": [
@@ -7529,14 +8537,17 @@
     "2558": [
       "amazon",
       "de-shaw",
-      "google"
+      "google",
+      "meta"
     ],
     "2559": [
       "amazon",
       "atlassian",
-      "bloomberg",
       "google",
       "ibm",
+      "mathworks",
+      "meta",
+      "microsoft",
       "paypal",
       "twilio"
     ],
@@ -7546,14 +8557,16 @@
       "bloomberg",
       "cashfree",
       "google",
-      "linkedin"
+      "meta",
+      "microsoft"
     ],
     "2561": [
       "amazon",
       "atlassian",
       "bloomberg",
       "google",
-      "oracle",
+      "meta",
+      "microsoft",
       "tiktok",
       "uber"
     ],
@@ -7566,6 +8579,7 @@
       "bloomberg",
       "google",
       "mcdonalds",
+      "meta",
       "qualcomm",
       "salesforce",
       "tcs"
@@ -7574,20 +8588,20 @@
       "trilogy"
     ],
     "2565": [
-      "doordash",
-      "meesho"
+      "doordash"
     ],
     "2566": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2569": [
       "trilogy"
     ],
     "2570": [
-      "amazon",
-      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "yandex"
     ],
     "2571": [
@@ -7595,7 +8609,6 @@
       "amazon",
       "bloomberg",
       "google",
-      "ibm",
       "microsoft",
       "nvidia",
       "salesforce",
@@ -7612,16 +8625,18 @@
     "2574": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2575": [
       "amazon",
       "google"
     ],
     "2577": [
-      "amazon",
       "atlassian",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2578": [
       "amazon",
@@ -7630,7 +8645,8 @@
     "2579": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2580": [
       "ibm",
@@ -7645,6 +8661,7 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "visa"
     ],
     "2584": [
@@ -7658,22 +8675,23 @@
     ],
     "2587": [
       "amazon",
-      "ibm",
       "j-p-morgan",
-      "jpmorgan"
+      "jpmorgan",
+      "microsoft"
     ],
     "2589": [
-      "google",
-      "snapchat"
+      "google"
     ],
     "2591": [
       "apple",
       "google",
       "gusto",
+      "mongodb",
       "zendesk"
     ],
     "2592": [
       "amazon",
+      "microsoft",
       "nvidia",
       "oracle",
       "twilio",
@@ -7684,66 +8702,77 @@
       "amazon",
       "bloomberg",
       "google",
-      "visa"
+      "meta"
     ],
     "2594": [
       "amazon",
       "deloitte",
       "google",
-      "hashedin"
+      "hashedin",
+      "meta",
+      "microsoft"
     ],
     "2595": [
-      "google"
+      "google",
+      "meta"
     ],
     "2596": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2597": [
       "amazon",
       "bloomberg",
-      "google",
       "infosys"
     ],
     "2598": [
       "amazon",
       "atlassian",
-      "ibm",
+      "citadel",
       "mercari"
     ],
     "2601": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2602": [
       "amazon",
+      "bloomberg",
       "ibm",
       "j-p-morgan",
       "jpmorgan"
     ],
     "2603": [
       "amazon",
+      "cisco",
       "google",
       "graviton",
       "lucid",
+      "meesho",
+      "meta",
+      "millennium",
       "oracle",
+      "phonepe",
       "salesforce",
       "uber",
       "uipath"
     ],
-    "2605": [
-      "tinkoff"
-    ],
     "2606": [
-      "amazon",
-      "josh-technology"
+      "amazon"
     ],
     "2607": [
+      "amazon",
+      "bloomberg",
       "morgan-stanley",
       "observeai"
     ],
     "2608": [
       "google",
+      "meta",
+      "phonepe",
       "zomato"
     ],
     "2609": [
@@ -7754,29 +8783,32 @@
       "google"
     ],
     "2611": [
-      "doordash"
+      "doordash",
+      "microsoft"
     ],
     "2612": [
       "infosys"
     ],
     "2614": [
-      "google",
-      "ibm"
+      "google"
     ],
     "2615": [
       "amazon",
+      "bloomberg",
       "bny-mellon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2616": [
       "amazon",
       "google",
-      "media-net",
+      "meta",
+      "microsoft",
       "navi",
       "zeta"
     ],
     "2617": [
-      "de-shaw",
       "huawei",
       "worldquant"
     ],
@@ -7792,54 +8824,56 @@
       "google"
     ],
     "2642": [
-      "nike",
       "samsung"
     ],
     "2643": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2644": [
       "de-shaw"
     ],
     "2645": [
       "google",
+      "ibm",
       "tokopedia"
     ],
     "2651": [
       "google"
     ],
     "2653": [
-      "amazon"
+      "amazon",
+      "infosys",
+      "meta"
     ],
     "2654": [
       "amazon",
       "google"
     ],
-    "2656": [
-      "amazon"
-    ],
     "2657": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "yandex"
     ],
     "2658": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2659": [
-      "google",
-      "zepto"
+      "google"
     ],
     "2660": [
       "de-shaw"
     ],
     "2661": [
       "amazon",
-      "bloomberg",
       "citadel",
       "google"
     ],
@@ -7853,6 +8887,7 @@
     "2672": [
       "amazon",
       "capital-one",
+      "meta",
       "roblox",
       "tiktok",
       "uber",
@@ -7861,42 +8896,42 @@
     "2673": [
       "tiktok"
     ],
-    "2678": [
-      "google"
-    ],
     "2680": [
-      "de-shaw",
+      "infosys",
+      "microsoft",
+      "point72",
       "visa"
     ],
     "2683": [
-      "amazon",
-      "google"
+      "amazon"
     ],
     "2684": [
-      "accenture",
       "google"
     ],
     "2685": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2696": [
-      "amazon",
       "bolt",
       "google",
       "j-p-morgan",
       "jpmorgan",
+      "meta",
       "wells-fargo"
     ],
     "2697": [
-      "paypal"
+      "amazon",
+      "ibm",
+      "mathworks",
+      "meta",
+      "visa"
     ],
     "2698": [
       "amazon",
       "bloomberg",
-      "google"
-    ],
-    "2699": [
       "google"
     ],
     "2706": [
@@ -7905,18 +8940,16 @@
     ],
     "2707": [
       "amazon",
-      "google",
-      "pornhub"
+      "google"
     ],
     "2712": [
-      "nutanix"
+      "amazon"
     ],
     "2716": [
       "bloomberg",
       "google"
     ],
     "2719": [
-      "cisco",
       "goldman-sachs"
     ],
     "2731": [
@@ -7924,23 +8957,21 @@
       "oyo"
     ],
     "2734": [
-      "agoda",
-      "amazon",
-      "goldman-sachs",
-      "ibm"
+      "goldman-sachs"
     ],
     "2735": [
-      "amazon",
-      "deutsche-bank"
+      "amazon"
     ],
     "2739": [
-      "compass"
+      "amazon",
+      "bloomberg",
+      "compass",
+      "meta"
     ],
     "2742": [
       "amazon",
       "google",
-      "media-net",
-      "meesho",
+      "meta",
       "snowflake"
     ],
     "2745": [
@@ -7955,21 +8986,26 @@
     "2749": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2750": [
       "flipkart"
     ],
     "2751": [
       "amazon",
-      "flipkart",
       "google",
+      "meesho",
+      "meta",
+      "microsoft",
       "nokia"
     ],
     "2762": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2763": [
       "google"
@@ -7992,27 +9028,29 @@
     "2769": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2771": [
       "amazon",
-      "citadel",
       "google",
-      "meesho",
       "polar",
       "squarepoint-capital",
       "visa"
     ],
     "2772": [
       "amazon",
-      "google"
+      "google",
+      "hudson-river-trading"
     ],
     "2778": [
+      "bloomberg",
       "google"
     ],
     "2779": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2780": [
       "amazon",
@@ -8020,20 +9058,25 @@
     ],
     "2781": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2784": [
-      "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2785": [
       "amazon",
-      "google"
+      "cognizant",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2787": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2788": [
       "amazon",
@@ -8048,23 +9091,25 @@
       "amazon"
     ],
     "2791": [
+      "goldman-sachs",
       "google",
+      "microsoft",
       "thoughtspot",
       "uber",
       "weride"
     ],
     "2798": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "2799": [
       "amazon",
       "google",
+      "meta",
       "tiktok"
     ],
     "2800": [
-      "bloomberg",
-      "de-shaw",
-      "google"
+      "de-shaw"
     ],
     "2801": [
       "amazon",
@@ -8072,7 +9117,9 @@
     ],
     "2807": [
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2808": [
       "amazon"
@@ -8087,25 +9134,32 @@
       "moneylion"
     ],
     "2812": [
+      "amazon",
+      "bloomberg",
       "google",
-      "imc",
-      "uber"
+      "intuit",
+      "meta",
+      "microsoft",
+      "uber",
+      "zomato"
     ],
     "2815": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2816": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2817": [
       "capital-one",
       "google",
+      "meta",
       "roblox",
       "sig",
       "tiktok",
-      "uber",
       "visa"
     ],
     "2818": [
@@ -8113,12 +9167,13 @@
     ],
     "2824": [
       "amazon",
-      "bloomberg",
       "google",
-      "josh-technology"
+      "meta",
+      "microsoft"
     ],
     "2825": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "2826": [
       "uipath"
@@ -8127,6 +9182,7 @@
       "infosys"
     ],
     "2828": [
+      "amazon",
       "uber"
     ],
     "2829": [
@@ -8136,13 +9192,14 @@
       "amazon"
     ],
     "2831": [
-      "meesho",
+      "microsoft",
       "palo-alto-networks"
     ],
     "2833": [
       "barclays",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2834": [
       "infosys"
@@ -8156,12 +9213,14 @@
     ],
     "2839": [
       "citrix",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2840": [
       "amazon",
       "citrix",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2841": [
       "amazon"
@@ -8172,11 +9231,15 @@
     "2843": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2845": [
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2846": [
       "sprinklr"
@@ -8189,14 +9252,13 @@
       "google"
     ],
     "2850": [
+      "american-express",
       "geico",
-      "google",
       "guidewire",
       "tiktok"
     ],
     "2851": [
       "google",
-      "mathworks",
       "snowflake"
     ],
     "2855": [
@@ -8211,12 +9273,14 @@
     ],
     "2858": [
       "amazon",
+      "cashfree",
       "google",
       "mathworks",
       "meesho",
       "microsoft",
       "oracle",
       "paypal",
+      "phonepe",
       "salesforce",
       "uber"
     ],
@@ -8227,7 +9291,9 @@
       "amazon"
     ],
     "2861": [
+      "coupang",
       "mathworks",
+      "microsoft",
       "sofi",
       "uber"
     ],
@@ -8235,13 +9301,16 @@
       "purplle"
     ],
     "2864": [
-      "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "2865": [
       "salesforce"
     ],
     "2866": [
+      "arcesium",
+      "expedia",
+      "microsoft",
       "salesforce"
     ],
     "2867": [
@@ -8251,14 +9320,16 @@
       "deutsche-bank"
     ],
     "2870": [
-      "amazon"
+      "amazon",
+      "meta"
     ],
     "2872": [
       "amazon",
-      "google"
+      "google",
+      "infosys",
+      "microsoft"
     ],
     "2873": [
-      "amazon",
       "google",
       "media-net",
       "medianet"
@@ -8280,7 +9351,8 @@
     "2894": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "2895": [
       "adobe",
@@ -8291,19 +9363,25 @@
       "zeta"
     ],
     "2897": [
+      "amazon",
+      "google",
       "sprinklr"
     ],
     "2900": [
       "fourkites"
     ],
     "2901": [
-      "fourkites"
+      "fourkites",
+      "meta"
     ],
     "2903": [
       "paytm"
     ],
     "2904": [
-      "ibm",
+      "akuna-capital",
+      "amazon",
+      "expedia",
+      "google",
       "wells-fargo",
       "yelp"
     ],
@@ -8313,29 +9391,34 @@
     "2906": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2910": [
       "amazon"
     ],
     "2914": [
       "bloomberg",
-      "google"
+      "google",
+      "ibm",
+      "meta",
+      "microsoft"
     ],
     "2915": [
-      "amazon",
-      "intuit"
+      "intuit",
+      "meta"
     ],
     "2916": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "2917": [
       "amazon"
     ],
     "2918": [
       "amazon",
-      "citadel",
       "google",
+      "mathworks",
       "salesforce",
       "squarepoint-capital"
     ],
@@ -8364,6 +9447,8 @@
     "2929": [
       "amazon",
       "google",
+      "meta",
+      "phonepe",
       "rubrik"
     ],
     "2930": [
@@ -8377,7 +9462,8 @@
       "zscaler"
     ],
     "2933": [
-      "atlassian"
+      "atlassian",
+      "karat"
     ],
     "2935": [
       "zscaler"
@@ -8387,41 +9473,47 @@
     ],
     "2938": [
       "1kosmos",
-      "accenture",
-      "amazon",
-      "google"
+      "amazon"
     ],
     "2939": [
       "atlassian",
       "google",
       "rippling",
-      "squarepoint-capital"
+      "squarepoint-capital",
+      "zomato"
     ],
     "2940": [
       "amazon",
       "google",
-      "infosys"
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "2942": [
       "amazon",
-      "bloomberg",
       "deliveroo",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2943": [
       "amazon",
       "google",
+      "meta",
       "swiggy"
     ],
     "2945": [
       "amazon",
       "google",
+      "media-net",
       "medianet",
       "tiktok"
     ],
     "2946": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "salesforce"
     ],
     "2947": [
@@ -8430,8 +9522,12 @@
     "2948": [
       "amazon",
       "atlassian",
+      "bloomberg",
+      "goldman-sachs",
       "google",
       "ibm",
+      "meta",
+      "microsoft",
       "phonepe",
       "uber"
     ],
@@ -8440,17 +9536,22 @@
     ],
     "2951": [
       "accelya",
-      "google"
+      "google",
+      "meta",
+      "tcs"
     ],
     "2952": [
-      "amazon",
       "bloomberg",
-      "flipkart"
+      "flipkart",
+      "google",
+      "meta"
     ],
     "2953": [
       "meesho"
     ],
     "2954": [
+      "meta",
+      "microsoft",
       "oracle",
       "sap",
       "tekion",
@@ -8460,6 +9561,7 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "yandex"
     ],
     "2957": [
@@ -8467,9 +9569,11 @@
     ],
     "2958": [
       "amazon",
+      "bloomberg",
       "citadel",
       "google",
-      "makemytrip"
+      "makemytrip",
+      "rippling"
     ],
     "2959": [
       "atlassian",
@@ -8486,7 +9590,9 @@
       "adobe",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2963": [
       "google"
@@ -8495,13 +9601,17 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
+      "tcs",
       "zoho"
     ],
     "2966": [
       "amazon",
       "bloomberg",
       "google",
-      "salesforce"
+      "meta",
+      "microsoft"
     ],
     "2967": [
       "google"
@@ -8512,15 +9622,15 @@
       "phonepe"
     ],
     "2970": [
-      "apple"
+      "apple",
+      "microsoft"
     ],
     "2971": [
       "airtel"
     ],
     "2972": [
       "apple",
-      "de-shaw",
-      "ibm"
+      "de-shaw"
     ],
     "2973": [
       "amazon"
@@ -8529,10 +9639,11 @@
       "amazon",
       "bloomberg",
       "bt-group",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2975": [
-      "atlassian",
       "bloomberg",
       "google"
     ],
@@ -8544,25 +9655,28 @@
     "2977": [
       "amazon",
       "atlassian",
-      "google"
+      "google",
+      "microsoft"
     ],
     "2980": [
       "meituan"
     ],
     "2981": [
-      "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "2982": [
-      "google",
-      "rubrik"
+      "google"
     ],
     "2996": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "microsoft"
     ],
     "2997": [
       "amazon",
-      "american-express",
       "auriga"
     ],
     "2998": [
@@ -8570,138 +9684,137 @@
     ],
     "2999": [
       "google",
-      "hashedin",
       "jd",
+      "meta",
       "sprinklr"
     ],
     "3000": [
       "accenture",
-      "atlassian",
-      "google"
+      "amazon",
+      "google",
+      "meta"
     ],
     "3001": [
-      "goldman-sachs",
-      "wipro"
+      "goldman-sachs"
     ],
     "3002": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "3003": [
-      "hilabs",
-      "thoughtworks"
+      "hilabs"
     ],
     "3005": [
       "amazon",
       "bloomberg",
-      "capgemini",
       "cred",
       "google",
+      "meta",
+      "microsoft",
       "walmart-labs"
     ],
     "3006": [
       "bloomberg",
       "google",
-      "samsara"
+      "microsoft"
     ],
     "3007": [
       "google"
-    ],
-    "3008": [
-      "google",
-      "phonepe"
     ],
     "3010": [
       "amazon",
       "american-express",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3011": [
-      "amazon",
-      "edelweiss",
       "edelweiss-group",
-      "google"
+      "meta",
+      "microsoft"
     ],
     "3012": [
       "bny-mellon",
       "dtcc",
-      "hashedin",
       "oracle"
     ],
     "3013": [
       "amazon",
       "american-express",
-      "google",
-      "jio"
+      "google"
     ],
     "3014": [
       "amazon",
+      "bloomberg",
       "elitmus",
       "google",
-      "snap",
-      "snapchat"
+      "snap"
     ],
     "3015": [
       "oracle"
     ],
     "3016": [
       "amazon",
-      "de-shaw"
+      "bloomberg",
+      "google"
     ],
     "3017": [
       "oracle"
     ],
     "3019": [
-      "amazon",
-      "apple",
       "autodesk",
+      "capital-one",
+      "meta",
       "visa"
     ],
     "3020": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3021": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "rubrik"
-    ],
-    "3022": [
-      "aon"
     ],
     "3024": [
       "bloomberg",
       "google",
-      "ibm"
+      "ibm",
+      "meta",
+      "microsoft"
     ],
     "3025": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3026": [
       "amazon",
       "atlassian",
+      "coupang",
       "google",
-      "groww",
-      "zepto"
+      "groww"
     ],
     "3027": [
       "google",
-      "uber"
+      "meta"
     ],
     "3028": [
       "accenture",
-      "amazon",
-      "google"
+      "amazon"
     ],
     "3029": [
       "sprinklr"
     ],
     "3030": [
-      "apple",
-      "jio"
+      "apple"
     ],
     "3031": [
       "sprinklr"
@@ -8710,24 +9823,23 @@
       "fidelity"
     ],
     "3034": [
-      "amazon",
       "autodesk",
       "capital-one",
+      "pinterest",
       "uber",
       "visa"
     ],
     "3035": [
       "bloomberg",
       "expedia",
-      "grammarly",
       "mathworks",
+      "microsoft",
       "salesforce",
       "squarepoint-capital",
       "visa"
     ],
     "3036": [
-      "autodesk",
-      "thoughtworks"
+      "autodesk"
     ],
     "3039": [
       "virtusa"
@@ -8747,16 +9859,14 @@
       "bloomberg",
       "bytedance",
       "capital-one",
-      "coinbase",
-      "databricks",
       "google",
+      "instacart",
+      "meta",
       "roblox",
       "sig",
       "the-trade-desk",
-      "tiktok",
       "uber",
-      "visa",
-      "ziprecruiter"
+      "visa"
     ],
     "3044": [
       "google"
@@ -8764,18 +9874,21 @@
     "3045": [
       "autodesk",
       "capital-one",
-      "samsung",
       "uber"
     ],
     "3046": [
       "adobe",
+      "amazon",
       "google",
+      "meta",
       "visa"
     ],
     "3047": [
       "bloomberg",
       "cisco",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3048": [
       "mathworks"
@@ -8790,36 +9903,41 @@
     "3066": [
       "amazon",
       "google",
+      "meta",
       "tcs"
     ],
     "3067": [
+      "rippling",
       "thoughtspot",
       "ubs"
     ],
     "3068": [
-      "blackrock",
       "deutsche-bank",
-      "google"
+      "google",
+      "meta"
     ],
     "3069": [
       "amazon",
-      "autodesk"
+      "autodesk",
+      "google",
+      "meta",
+      "visa"
     ],
     "3070": [
       "barclays",
       "google"
     ],
     "3071": [
-      "amazon",
       "capital-one",
       "roblox",
       "tiktok",
       "uber",
-      "visa",
-      "ziprecruiter"
+      "visa"
     ],
     "3072": [
-      "autodesk"
+      "autodesk",
+      "capital-one",
+      "google"
     ],
     "3074": [
       "apple",
@@ -8828,7 +9946,8 @@
     ],
     "3075": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3076": [
       "affirm",
@@ -8843,15 +9962,15 @@
       "larsen-toubro"
     ],
     "3080": [
-      "barclays",
-      "samsung"
+      "barclays"
     ],
     "3081": [
       "amazon"
     ],
     "3082": [
       "de-shaw",
-      "google"
+      "google",
+      "teradata"
     ],
     "3083": [
       "rubrik"
@@ -8865,6 +9984,12 @@
       "tiktok"
     ],
     "3090": [
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft",
+      "morgan-stanley",
       "walmart-labs"
     ],
     "3091": [
@@ -8880,6 +10005,7 @@
       "google"
     ],
     "3095": [
+      "amazon",
       "mitsogo"
     ],
     "3096": [
@@ -8887,6 +10013,8 @@
     ],
     "3097": [
       "google",
+      "meta",
+      "microsoft",
       "mitsogo"
     ],
     "3098": [
@@ -8894,7 +10022,8 @@
     ],
     "3100": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3101": [
       "capital-one"
@@ -8904,6 +10033,8 @@
       "bloomberg",
       "google",
       "larsen-toubro",
+      "meta",
+      "microsoft",
       "yandex"
     ],
     "3106": [
@@ -8916,15 +10047,19 @@
       "amazon",
       "de-shaw",
       "google",
+      "meta",
+      "microsoft",
       "turing"
     ],
     "3110": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3113": [
-      "amazon"
+      "amazon",
+      "linkedin"
     ],
     "3114": [
       "google"
@@ -8937,26 +10072,27 @@
     ],
     "3120": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3121": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3122": [
       "turing"
     ],
     "3123": [
       "doordash",
+      "uber",
       "weride"
     ],
     "3128": [
-      "google",
       "mitsogo"
     ],
     "3130": [
-      "amazon",
-      "ibm"
+      "amazon"
     ],
     "3131": [
       "mitsogo"
@@ -8970,26 +10106,28 @@
       "google"
     ],
     "3134": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "3136": [
       "amazon",
       "bloomberg",
       "expedia",
       "google",
+      "meta",
+      "microsoft",
       "tcs",
       "ukg"
     ],
     "3137": [
-      "google",
-      "turing"
+      "google"
     ],
     "3138": [
       "turing",
       "ukg"
     ],
     "3139": [
-      "amazon"
+      "microsoft"
     ],
     "3143": [
       "hashedin"
@@ -9019,15 +10157,16 @@
       "google"
     ],
     "3151": [
-      "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "national-payments-coorperation-india",
       "national-payments-corporation-of-india"
     ],
     "3152": [
-      "amazon",
       "bloomberg",
+      "microsoft",
       "national-payments-coorperation-india",
       "national-payments-corporation-of-india"
     ],
@@ -9039,7 +10178,8 @@
       "amazon"
     ],
     "3158": [
-      "google"
+      "google",
+      "meta"
     ],
     "3159": [
       "amazon",
@@ -9053,28 +10193,32 @@
       "google"
     ],
     "3161": [
+      "amazon",
       "capital-one",
       "ebay",
       "google",
+      "hudson-river-trading",
+      "meta",
+      "microsoft",
       "paypay",
       "roblox",
       "sig",
+      "tiktok",
       "uber",
       "visa"
     ],
     "3162": [
-      "airbus",
       "airbus-se"
     ],
     "3163": [
       "amazon",
       "apple",
       "google",
-      "qualcomm",
-      "tcs"
+      "meta",
+      "microsoft",
+      "qualcomm"
     ],
     "3164": [
-      "airbus",
       "airbus-se",
       "amazon"
     ],
@@ -9089,7 +10233,9 @@
     ],
     "3169": [
       "amazon",
+      "bloomberg",
       "google",
+      "microsoft",
       "swiggy"
     ],
     "3170": [
@@ -9097,6 +10243,8 @@
       "bloomberg",
       "flexera",
       "google",
+      "meta",
+      "microsoft",
       "salesforce"
     ],
     "3171": [
@@ -9106,7 +10254,8 @@
       "amazon",
       "bloomberg",
       "flexera",
-      "google"
+      "google",
+      "meta"
     ],
     "3175": [
       "ibm",
@@ -9116,6 +10265,7 @@
       "snowflake"
     ],
     "3177": [
+      "bny-mellon",
       "snowflake"
     ],
     "3178": [
@@ -9138,6 +10288,8 @@
       "bloomberg",
       "citadel",
       "google",
+      "meta",
+      "microsoft",
       "phonepe"
     ],
     "3187": [
@@ -9152,6 +10304,8 @@
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "3192": [
@@ -9161,16 +10315,17 @@
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "3194": [
-      "amazon",
-      "google"
+      "amazon"
     ],
     "3195": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "3196": [
@@ -9179,38 +10334,48 @@
     "3197": [
       "amazon",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "3200": [
+      "google",
       "salesforce"
     ],
     "3201": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3202": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "3203": [
       "google",
+      "microsoft",
       "oracle",
-      "servicenow"
+      "servicenow",
+      "tekion"
     ],
     "3206": [
       "amazon",
-      "google",
       "samsara"
     ],
     "3207": [
       "rubrik"
     ],
     "3208": [
+      "amazon",
       "bloomberg",
+      "capital-one",
       "ebay",
       "google",
+      "microsoft",
       "samsara"
     ],
     "3209": [
@@ -9219,10 +10384,12 @@
     "3211": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3212": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "3213": [
       "mitsogo"
@@ -9234,20 +10401,18 @@
     "3217": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3222": [
       "bloomberg"
     ],
     "3223": [
-      "amazon",
-      "bloomberg",
       "ibm"
     ],
     "3224": [
-      "airbus",
-      "airbus-se",
-      "google"
+      "airbus-se"
     ],
     "3225": [
       "amazon",
@@ -9260,21 +10425,24 @@
     ],
     "3227": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3228": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3229": [
       "amazon",
-      "google"
+      "microsoft"
     ],
     "3234": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3238": [
       "google"
@@ -9284,99 +10452,80 @@
     ],
     "3243": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3248": [
-      "google"
+      "amazon"
     ],
     "3250": [
-      "arcesium",
       "google"
-    ],
-    "3251": [
-      "bny-mellon"
     ],
     "3254": [
-      "bloomberg",
-      "google"
-    ],
-    "3258": [
-      "google"
-    ],
-    "3260": [
       "amazon",
+      "bloomberg",
       "google"
     ],
     "3264": [
-      "amazon",
-      "bloomberg",
-      "google"
+      "microsoft"
     ],
     "3265": [
       "info-edge"
-    ],
-    "3266": [
-      "amazon",
-      "google"
     ],
     "3270": [
       "google"
     ],
     "3271": [
+      "amazon",
       "google"
     ],
     "3272": [
-      "google"
+      "google",
+      "meta"
     ],
     "3273": [
       "amazon"
     ],
     "3274": [
-      "amazon",
-      "bloomberg"
-    ],
-    "3275": [
-      "google"
-    ],
-    "3277": [
-      "google"
-    ],
-    "3280": [
-      "google"
+      "bloomberg",
+      "meta"
     ],
     "3281": [
-      "amazon",
       "de-shaw"
     ],
     "3282": [
-      "google"
-    ],
-    "3283": [
-      "google"
+      "google",
+      "meta"
     ],
     "3285": [
       "google"
     ],
     "3286": [
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3287": [
       "google"
     ],
     "3289": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3291": [
+      "media-net",
       "medianet"
     ],
     "3295": [
+      "ibm",
       "salesforce"
     ],
     "3296": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3297": [
       "amazon"
@@ -9387,11 +10536,14 @@
     "3304": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3306": [
       "amazon",
-      "bloomberg"
+      "bloomberg",
+      "microsoft"
     ],
     "3307": [
       "amazon",
@@ -9399,27 +10551,33 @@
       "google"
     ],
     "3309": [
-      "amazon",
       "google"
     ],
     "3310": [
-      "bloomberg"
+      "amazon",
+      "bloomberg",
+      "google"
     ],
     "3312": [
+      "amazon",
+      "bloomberg",
       "google"
     ],
     "3314": [
       "amazon",
       "aon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3315": [
       "amazon",
-      "aon"
+      "aon",
+      "meta",
+      "microsoft"
     ],
     "3316": [
-      "google"
+      "de-shaw"
     ],
     "3317": [
       "amazon"
@@ -9427,23 +10585,15 @@
     "3318": [
       "amazon",
       "bloomberg",
-      "google"
-    ],
-    "3319": [
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3320": [
       "google"
     ],
     "3321": [
       "bloomberg",
-      "google"
-    ],
-    "3325": [
-      "google"
-    ],
-    "3326": [
-      "amazon",
       "google"
     ],
     "3327": [
@@ -9453,8 +10603,9 @@
       "amazon",
       "bloomberg",
       "google",
-      "lowe",
       "lowe-s",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "3332": [
@@ -9463,18 +10614,25 @@
     "3333": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3334": [
       "info-edge"
     ],
     "3335": [
       "amazon",
-      "google"
+      "google",
+      "mathworks",
+      "meta"
     ],
     "3336": [
+      "amazon",
+      "bloomberg",
       "google",
-      "infosys"
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "3337": [
       "google"
@@ -9485,6 +10643,7 @@
     "3341": [
       "bloomberg",
       "google",
+      "meta",
       "uber"
     ],
     "3342": [
@@ -9493,15 +10652,22 @@
       "uber"
     ],
     "3343": [
-      "google"
+      "google",
+      "meta"
     ],
     "3345": [
-      "accenture"
+      "accenture",
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3346": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3347": [
       "amazon",
@@ -9510,12 +10676,16 @@
     ],
     "3348": [
       "accenture",
-      "google"
+      "amazon",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3349": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3350": [
       "google"
@@ -9529,18 +10699,22 @@
     "3354": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3355": [
       "amazon",
       "bloomberg",
       "chubb",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3356": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "uber"
     ],
     "3357": [
@@ -9563,20 +10737,25 @@
     "3366": [
       "amazon",
       "google",
+      "microsoft",
       "oracle",
       "salesforce"
     ],
     "3367": [
-      "gameskraft"
+      "gameskraft",
+      "linkedin",
+      "uber"
     ],
     "3370": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3371": [
       "amazon",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta"
     ],
     "3372": [
       "google",
@@ -9587,20 +10766,20 @@
       "jio"
     ],
     "3375": [
-      "bloomberg",
       "google",
-      "lowe",
       "lowe-s"
     ],
     "3376": [
       "ivp"
     ],
     "3377": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "3379": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3380": [
       "google",
@@ -9609,14 +10788,14 @@
     "3381": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3382": [
       "google",
       "ukg"
     ],
     "3386": [
-      "amazon",
       "j-p-morgan",
       "jpmorgan"
     ],
@@ -9626,17 +10805,17 @@
       "uber"
     ],
     "3388": [
-      "amazon",
       "bloomberg"
     ],
     "3389": [
-      "google",
       "tiktok"
     ],
     "3392": [
       "amazon",
       "cognizant",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3394": [
       "amazon",
@@ -9646,19 +10825,24 @@
     "3396": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3397": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3398": [
       "google",
       "salesforce"
     ],
     "3399": [
-      "salesforce"
+      "amazon",
+      "arista-networks",
+      "salesforce",
+      "squarepoint-capital"
     ],
     "3402": [
       "ibm"
@@ -9666,16 +10850,18 @@
     "3403": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3404": [
-      "bloomberg",
       "google"
     ],
     "3405": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
       "phonepe"
     ],
     "3407": [
@@ -9685,7 +10871,9 @@
       "amazon",
       "apple",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft",
+      "tiktok"
     ],
     "3409": [
       "google",
@@ -9709,16 +10897,21 @@
     ],
     "3414": [
       "amazon",
+      "bloomberg",
+      "google",
+      "meta",
       "sprinklr"
     ],
     "3417": [
       "google",
+      "meta",
       "tcs"
     ],
     "3418": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "phonepe"
     ],
     "3419": [
@@ -9726,15 +10919,17 @@
       "uber"
     ],
     "3420": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "3423": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3424": [
-      "amazon",
       "google"
     ],
     "3426": [
@@ -9744,7 +10939,7 @@
     ],
     "3428": [
       "amazon",
-      "bloomberg"
+      "meta"
     ],
     "3429": [
       "amazon",
@@ -9755,17 +10950,19 @@
       "accenture",
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3433": [
       "bcg",
       "bloomberg",
+      "microsoft",
       "visa"
     ],
     "3434": [
       "amazon",
-      "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3435": [
       "phonepe"
@@ -9779,12 +10976,14 @@
       "amazon",
       "bloomberg",
       "fivetran",
-      "google"
+      "google",
+      "meta"
     ],
     "3440": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3441": [
       "fractal-analytics",
@@ -9793,10 +10992,13 @@
     "3442": [
       "amazon",
       "google",
+      "meta",
       "microsoft"
     ],
     "3443": [
       "bloomberg",
+      "meta",
+      "microsoft",
       "uber"
     ],
     "3445": [
@@ -9804,18 +11006,20 @@
       "bloomberg",
       "fractal-analytics",
       "google",
+      "meta",
       "microsoft"
     ],
     "3446": [
       "amazon",
       "google",
+      "meta",
+      "microsoft",
       "verizon"
     ],
     "3447": [
       "bcg"
     ],
     "3449": [
-      "amazon",
       "infosys"
     ],
     "3452": [
@@ -9825,7 +11029,8 @@
     "3453": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3454": [
       "amazon",
@@ -9846,12 +11051,15 @@
     "3459": [
       "amazon",
       "google",
+      "microsoft",
       "roblox",
       "visa"
     ],
     "3461": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3462": [
       "amazon"
@@ -9864,7 +11072,6 @@
       "infosys"
     ],
     "3468": [
-      "google",
       "traveloka"
     ],
     "3469": [
@@ -9875,20 +11082,26 @@
     ],
     "3471": [
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "meta",
+      "microsoft"
     ],
     "3472": [
       "google"
     ],
     "3474": [
-      "amazon",
       "barclays",
       "google",
+      "microsoft",
       "tiktok"
     ],
     "3477": [
       "amazon",
+      "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "udemy"
     ],
     "3478": [
@@ -9897,21 +11110,27 @@
     "3479": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3480": [
       "amazon",
       "bloomberg",
       "google",
-      "linkedin"
+      "linkedin",
+      "microsoft"
     ],
     "3483": [
       "amazon",
-      "google"
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3484": [
       "amazon",
       "bloomberg",
+      "citadel",
       "google",
       "openai",
       "rippling"
@@ -9922,12 +11141,15 @@
     "3487": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3488": [
       "amazon",
       "bloomberg",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "3489": [
@@ -9940,48 +11162,65 @@
       "amazon",
       "bloomberg",
       "goldman-sachs",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3495": [
       "axis-bank",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3498": [
+      "amazon",
+      "bloomberg",
       "capgemini",
       "google"
     ],
     "3499": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3503": [
-      "google"
-    ],
-    "3504": [
-      "google"
+      "meta"
     ],
     "3507": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3508": [
       "amazon",
       "cisco",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3510": [
       "amazon",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3512": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3513": [
-      "meesho"
+      "amazon",
+      "google",
+      "meesho",
+      "microsoft"
     ],
     "3514": [
+      "amazon",
+      "bloomberg",
       "meesho"
     ],
     "3515": [
@@ -9990,10 +11229,15 @@
     "3516": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3517": [
-      "amazon"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3522": [
       "apple"
@@ -10002,9 +11246,13 @@
       "google"
     ],
     "3524": [
+      "amazon",
+      "bloomberg",
+      "google",
       "rubrik"
     ],
     "3525": [
+      "google",
       "rubrik"
     ],
     "3528": [
@@ -10018,13 +11266,23 @@
       "google"
     ],
     "3532": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3534": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "3536": [
-      "google"
+      "amazon",
+      "bloomberg",
+      "google",
+      "meta"
     ],
     "3537": [
       "google"
@@ -10034,27 +11292,33 @@
     ],
     "3541": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3542": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3545": [
-      "google"
+      "google",
+      "meta"
     ],
     "3547": [
       "bloomberg"
     ],
     "3550": [
+      "bloomberg",
       "google"
     ],
     "3551": [
+      "amazon",
       "google"
     ],
     "3552": [
       "amazon",
+      "meta",
       "visa"
     ],
     "3556": [
@@ -10064,17 +11328,21 @@
       "bloomberg"
     ],
     "3562": [
-      "google"
+      "google",
+      "meta"
     ],
     "3568": [
-      "bloomberg"
+      "amazon",
+      "bloomberg",
+      "google"
     ],
     "3572": [
       "amazon"
     ],
     "3573": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3574": [
       "google"
@@ -10084,24 +11352,30 @@
     ],
     "3576": [
       "flipkart",
+      "meta",
       "microsoft"
     ],
     "3577": [
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3578": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3582": [
       "bloomberg"
     ],
     "3583": [
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3584": [
+      "amazon",
       "kla"
     ],
     "3585": [
@@ -10115,10 +11389,12 @@
       "google"
     ],
     "3592": [
-      "google"
+      "google",
+      "meta"
     ],
     "3593": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "3597": [
       "google"
@@ -10136,16 +11412,21 @@
       "amazon"
     ],
     "3606": [
-      "google"
+      "google",
+      "meta"
     ],
     "3607": [
       "amazon",
+      "cisco",
       "google",
+      "meta",
+      "microsoft",
       "salesforce",
       "zeta"
     ],
     "3608": [
-      "amazon"
+      "amazon",
+      "phonepe"
     ],
     "3609": [
       "bloomberg"
@@ -10153,29 +11434,37 @@
     "3612": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "microsoft"
     ],
     "3613": [
       "apple",
       "google",
+      "microsoft",
       "salesforce"
     ],
     "3614": [
       "amazon",
-      "google"
+      "google",
+      "meta",
+      "microsoft"
     ],
     "3619": [
-      "google"
+      "google",
+      "intuit"
     ],
     "3623": [
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3625": [
-      "google"
+      "google",
+      "meta"
     ],
     "3627": [
-      "amazon"
+      "amazon",
+      "ibm"
     ],
     "3628": [
       "de-shaw"
@@ -10183,6 +11472,8 @@
     "3629": [
       "amazon",
       "google",
+      "meta",
+      "teradata",
       "uber"
     ],
     "3630": [
@@ -10191,16 +11482,20 @@
     "3634": [
       "amazon",
       "google",
+      "meta",
       "salesforce"
     ],
     "3636": [
       "adobe",
       "amazon",
-      "google"
+      "google",
+      "meta"
     ],
     "3637": [
       "amazon",
-      "google"
+      "google",
+      "infosys",
+      "meta"
     ],
     "3638": [
       "amazon"
@@ -10211,7 +11506,11 @@
     "3640": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "infosys",
+      "inmobi",
+      "meta",
+      "microsoft"
     ],
     "3644": [
       "amazon"
@@ -10225,12 +11524,15 @@
     ],
     "3648": [
       "amazon",
-      "google"
+      "cisco",
+      "google",
+      "microsoft"
     ],
     "3649": [
       "atlassian",
       "bloomberg",
       "goldman-sachs",
+      "microsoft",
       "squarepoint-capital",
       "visa",
       "wise"
@@ -10240,27 +11542,37 @@
       "asana",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "oracle"
     ],
     "3651": [
       "amazon",
       "google",
+      "meta",
       "visa"
     ],
     "3652": [
       "amazon",
+      "meta",
+      "microsoft",
+      "tiktok",
       "uber",
       "visa"
     ],
     "3653": [
-      "amazon"
+      "amazon",
+      "infosys"
     ],
     "3655": [
-      "amazon"
+      "amazon",
+      "infosys"
     ],
     "3658": [
       "bloomberg",
-      "google"
+      "google",
+      "microsoft",
+      "tcs"
     ],
     "3659": [
       "google"
@@ -10269,10 +11581,14 @@
       "amazon",
       "bloomberg",
       "google",
+      "media-net",
       "medianet"
     ],
     "3661": [
-      "amazon"
+      "amazon",
+      "google",
+      "infosys",
+      "microsoft"
     ],
     "3663": [
       "flipkart"
@@ -10282,18 +11598,22 @@
       "google"
     ],
     "3665": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "3666": [
       "amazon",
-      "google"
+      "google",
+      "infosys",
+      "microsoft"
     ],
     "3669": [
       "amazon",
       "google"
     ],
     "3671": [
-      "google"
+      "google",
+      "infosys"
     ],
     "3676": [
       "amazon",
@@ -10322,22 +11642,27 @@
     "3713": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta"
     ],
     "3714": [
       "amazon",
       "bloomberg",
       "google",
+      "meta",
+      "microsoft",
       "tcs"
     ],
     "3715": [
       "amazon",
-      "google"
+      "google",
+      "meesho"
     ],
     "3719": [
       "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "intuit"
     ],
     "3720": [
       "amazon",
@@ -10348,14 +11673,19 @@
       "google"
     ],
     "3728": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "3731": [
+      "amazon",
       "bloomberg",
-      "google"
+      "google",
+      "meta",
+      "tcs"
     ],
     "3732": [
-      "google"
+      "google",
+      "meta"
     ],
     "3733": [
       "amazon",
@@ -10382,6 +11712,8 @@
       "amazon"
     ],
     "3756": [
+      "amazon",
+      "bloomberg",
       "google"
     ],
     "3766": [
@@ -10391,7 +11723,8 @@
       "amazon"
     ],
     "3770": [
-      "google"
+      "google",
+      "meta"
     ],
     "3776": [
       "bloomberg"
@@ -10412,7 +11745,8 @@
       "amazon"
     ],
     "3794": [
-      "amazon"
+      "amazon",
+      "google"
     ],
     "3796": [
       "amazon",
@@ -10422,7 +11756,8 @@
       "oracle"
     ],
     "3803": [
-      "google"
+      "google",
+      "microsoft"
     ],
     "3805": [
       "google"
@@ -10431,12 +11766,15 @@
       "amazon"
     ],
     "3814": [
-      "amazon"
+      "amazon",
+      "microsoft"
     ],
     "3815": [
+      "crowdstrike",
       "google"
     ],
     "3816": [
+      "meta",
       "paytm"
     ],
     "3818": [
@@ -10446,6 +11784,7 @@
       "accolite"
     ],
     "3820": [
+      "ibm",
       "paypal"
     ],
     "3821": [
@@ -10475,7 +11814,6 @@
     "agoda": "Agoda",
     "airbnb": "Airbnb",
     "airbus-se": "Airbus Se",
-    "airbus": "Airbus",
     "airtel": "Airtel",
     "airwallex": "Airwallex",
     "akamai": "Akamai",
@@ -10505,7 +11843,6 @@
     "apple": "Apple",
     "applied-intuition": "Applied Intuition",
     "applovin": "Applovin",
-    "aqr-capital-management-llc": "Aqr Capital Management Llc",
     "aqr-capital-management": "Aqr Capital Management",
     "arcesium": "Arcesium",
     "argo-ai": "Argo Ai",
@@ -10544,6 +11881,7 @@
     "bolt": "Bolt",
     "booking-com": "Booking Com",
     "bookingcom": "Bookingcom",
+    "bosch": "Bosch",
     "box": "Box",
     "bp": "Bp",
     "braze": "Braze",
@@ -10577,7 +11915,6 @@
     "circle": "Circle",
     "cisco": "Cisco",
     "citadel": "Citadel",
-    "citi": "Citi",
     "citigroup": "Citigroup",
     "citrix": "Citrix",
     "clari": "Clari",
@@ -10608,7 +11945,6 @@
     "credit-karma": "Credit Karma",
     "criteo": "Criteo",
     "crowdstrike": "Crowdstrike",
-    "cruise-automation": "Cruise Automation",
     "cruise": "Cruise",
     "ctc": "Ctc",
     "curefit": "Curefit",
@@ -10631,6 +11967,7 @@
     "deltax": "Deltax",
     "deutsche-bank": "Deutsche Bank",
     "devrev": "Devrev",
+    "devsinc": "Devsinc",
     "dialpad": "Dialpad",
     "didi": "Didi",
     "directi": "Directi",
@@ -10652,7 +11989,6 @@
     "earnin": "Earnin",
     "ebay": "Ebay",
     "edelweiss-group": "Edelweiss Group",
-    "edelweiss": "Edelweiss",
     "elitmus": "Elitmus",
     "epam-systems": "Epam Systems",
     "epic-games": "Epic Games",
@@ -10787,7 +12123,6 @@
     "karat": "Karat",
     "keeptruckin": "Keeptruckin",
     "kickdrum": "Kickdrum",
-    "kla-tencor": "Kla Tencor",
     "kla": "Kla",
     "komprise": "Komprise",
     "kotak-mahindra-bank": "Kotak Mahindra Bank",
@@ -10797,7 +12132,6 @@
     "larsen-toubro": "Larsen Toubro",
     "leap-motion": "Leap Motion",
     "lendingkart-technologies": "Lendingkart Technologies",
-    "lendingkart": "Lendingkart",
     "lenskart": "Lenskart",
     "lg-electronics": "Lg Electronics",
     "liberty-mutual": "Liberty Mutual",
@@ -10809,7 +12143,6 @@
     "liveramp": "Liveramp",
     "livspace": "Livspace",
     "lowe-s": "Lowe S",
-    "lowe": "Lowe",
     "lti": "Lti",
     "lucid": "Lucid",
     "luxoft": "Luxoft",
@@ -10937,7 +12270,6 @@
     "publicis-sapient": "Publicis Sapient",
     "pubmatic": "Pubmatic",
     "pure-storage": "Pure Storage",
-    "pure": "Pure",
     "purplle": "Purplle",
     "pwc": "Pwc",
     "qualcomm": "Qualcomm",
@@ -10993,8 +12325,8 @@
     "sixt": "Sixt",
     "slice": "Slice",
     "smartnews": "Smartnews",
+    "smartsheet": "Smartsheet",
     "snap": "Snap",
-    "snapchat": "Snapchat",
     "snapdeal": "Snapdeal",
     "snowflake": "Snowflake",
     "societe-generale": "Societe Generale",
@@ -11052,7 +12384,6 @@
     "tomtom": "Tomtom",
     "toptal": "Toptal",
     "tower-research-capital": "Tower Research Capital",
-    "tower-research": "Tower Research",
     "tracxn": "Tracxn",
     "traveloka": "Traveloka",
     "trend-micro": "Trend Micro",
@@ -11078,10 +12409,10 @@
     "unstop": "Unstop",
     "upstart": "Upstart",
     "urban-company": "Urban Company",
+    "usaa": "Usaa",
     "ust": "Ust",
     "valve": "Valve",
     "veeva-systems": "Veeva Systems",
-    "veeva": "Veeva",
     "verily": "Verily",
     "veritas": "Veritas",
     "verizon": "Verizon",
@@ -11089,7 +12420,6 @@
     "viasat": "Viasat",
     "vimeo": "Vimeo",
     "virtu-financial": "Virtu Financial",
-    "virtu": "Virtu",
     "virtusa": "Virtusa",
     "visa": "Visa",
     "vk": "Vk",
@@ -11110,7 +12440,6 @@
     "wise": "Wise",
     "wish": "Wish",
     "wissen-technology": "Wissen Technology",
-    "wissen": "Wissen",
     "wix": "Wix",
     "workday": "Workday",
     "works-applications": "Works Applications",
